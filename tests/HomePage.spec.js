@@ -1,6 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const { HomePage } = require('../pages/Homepage.js');
 const { url } = require('inspector');
+const { page } = require('pdfkit');
 
 test.describe('Home Page', () => {
   test.beforeEach(async ({ page, baseURL }) => {
@@ -19,11 +20,29 @@ test.describe('Home Page', () => {
     expect(await page.title()).not.toBe("");
   });
 
-  test('TC-02 : Verify Logo is visible & clickable', async () => {
+  test('TC-02 : Verify Logo is visible & clickable', async ({ page, baseURL }) => {
     test.setTimeout(60000);
     await expect(hp.logo).toBeVisible();
+    await page.waitForTimeout(5000);
+
+    await page.getByRole('link', { name: 'Strategy' }).first().click();
+    await page.waitForTimeout(5000);
+    const currentUrl = page.url();
+    console.log("Current URL:", currentUrl);
+    await page.waitForTimeout(5000);
     await hp.logo.click();
-    console.log("Logo clicked successfully");
+    await expect(page).toHaveURL(baseURL);
+
+    const currentUrl2 = page.url().replace(/\/$/, '');
+    expect(currentUrl2).toBe(baseURL);
+    console.log("Logo clicked successfully, navigated back to Home Page:", currentUrl2);
+
+
+    // //   const currentUrl2 = page.url().replace(/\/$/, '');
+    // console.log("Navigated back to Home Page:", currentUrl2);
+    // console.log("Base URL:", baseURL);
+    // expect(currentUrl2).toEqual(baseURL);
+    // console.log("Logo clicked successfully");
 
   });
 
@@ -71,23 +90,23 @@ test.describe('Home Page', () => {
   });
 
 
-//  test('TC_07 : Verify Search Functionality Displays Results', async ({ page }) => {
-//   test.setTimeout(120000);
-//   const category = "Appointments";
-//   await page.getByRole('img', { name: 'Search' }).first().click();
-//   await page.waitForTimeout(5000);
-//   await page.locator("[placeholder='Search...']").fill(category);
-//   await page.waitForTimeout(5000);
-//   await page.keyboard.press('Enter');
-//   await page.waitForTimeout(10000);
+  //  test('TC_07 : Verify Search Functionality Displays Results', async ({ page }) => {
+  //   test.setTimeout(120000);
+  //   const category = "Appointments";
+  //   await page.getByRole('img', { name: 'Search' }).first().click();
+  //   await page.waitForTimeout(5000);
+  //   await page.locator("[placeholder='Search...']").fill(category);
+  //   await page.waitForTimeout(5000);
+  //   await page.keyboard.press('Enter');
+  //   await page.waitForTimeout(10000);
 
-//   const results = page.locator('.flex.flex-col.sm\\:flex-row').first();
-//   await expect(results).toBeVisible();
+  //   const results = page.locator('.flex.flex-col.sm\\:flex-row').first();
+  //   await expect(results).toBeVisible();
 
-//   const firstResultCategory = results.getByText(category).first();
-//   await expect(firstResultCategory).toBeVisible();
-//   await expect(firstResultCategory).toHaveText(category);
-// });
+  //   const firstResultCategory = results.getByText(category).first();
+  //   await expect(firstResultCategory).toBeVisible();
+  //   await expect(firstResultCategory).toHaveText(category);
+  // });
 
   test('TC_08 : Verify All Category Pages Return HTTP Status 200', async ({ request, baseURL, page }) => {
     test.setTimeout(180000);
@@ -421,5 +440,49 @@ test.describe('Home Page', () => {
   });
 
 
+  test('TC_21 : Validate author page loads with satus code 200', async ({ page, request }) => {
+    test.setTimeout(150000);
 
+    const authorLink = await page.locator("div[class='border-b-0.5 border-border last:border-b-0'] div[class=' pt-0 pb-4'] span[class='text-inactiveGray font-normal truncate capitalize flex-1 min-w-0'] a").first();
+    await authorLink.click();
+    await page.waitForTimeout(10000);
+    const authorPageURL = page.url();
+    const response = await request.get(authorPageURL);
+    expect(response.status()).toBe(200);
+    console.log(response.status(), 'status code for', authorPageURL);
+
+  });  
+
+  test('TC_22 : Validate author page author name and image is displayed correctly', async ({ page }) => {
+    test.setTimeout(150000);
+    const authorLink = await page.locator("div[class='border-b-0.5 border-border last:border-b-0'] div[class=' pt-0 pb-4'] span[class='text-inactiveGray font-normal truncate capitalize flex-1 min-w-0'] a").first();
+    await authorLink.click();
+     await page.waitForTimeout(10000);
+    await page.locator("h1[class='text-5xl md:text-7xl font-medium']").isVisible();
+    const authorName = page.locator("h1[class='text-5xl md:text-7xl font-medium']");
+    await expect(authorName).toBeVisible();
+    console.log("Author Name:", await authorName.innerText());  
+
+    //author image is not broken 
+   const  authorImage = page.getByRole('img', { name: 'Samriddhi Srivastava' });
+    await expect(authorImage).toBeVisible();
+    const imgSrc = await authorImage.getAttribute('src');
+    console.log(`Author image src: ${imgSrc}`);
+    const response = await page.request.get(imgSrc);
+    expect(response.status()).toBe(200);
+    console.log(`Author image is valid with status: ${response.status()}`);
+
+  });
+
+  test('TC_23 : Validate article is displayed in contribution section in author page', async ({ page }) => {
+    test.setTimeout(150000);
+   const authorLink = await page.locator("div[class='border-b-0.5 border-border last:border-b-0'] div[class=' pt-0 pb-4'] span[class='text-inactiveGray font-normal truncate capitalize flex-1 min-w-0'] a").first();
+    await authorLink.click();
+     await page.waitForTimeout(10000);
+     await expect(page.locator("body > div:nth-child(2) > main:nth-child(4) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2)")).toBeVisible();
+  
+  });
+
+
+  
 });

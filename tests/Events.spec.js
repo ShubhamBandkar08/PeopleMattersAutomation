@@ -208,6 +208,13 @@ test.describe('Event Page', () => {
     })
 
 
+    // test('TC_001 : Validate login',async ({ page }) => {
+    //     await page.goto('https://nuvio-events.nuviotech.co/');
+    //     await page.waitForTimeout(5000);
+    //     await page.locator("[placeholder='Enter your username']").fill('superadmin');
+    //     await page.locator("[id='password']").fill('Super@123');
+    //     await page.locator("[type='submit']").click();
 
 
+    // });
 });
