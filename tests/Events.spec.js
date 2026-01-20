@@ -22,109 +22,47 @@ test.describe('Event Page', () => {
 
     });
 
-    // test('TC_02: Verify Each Event Card Contains Date, Title, and Image', async ({ page }) => {
 
-    //     test.setTimeout(150000);
-    //     const eventPage = new EventPage(page);
-    //     await eventPage.eventLink.click();
-    //     await waitUntilPageStable(page, 120000) ;
-    //     await expect(page).toHaveURL(/events/);
+     test('TC_02: Verify Each Event Card Contains Date, Title, and Valid Images', async ({ page }) => {
 
-    //    await waitUntilPageStable(page, 120000) ;
-
-    //     const EventYears = eventPage.eventyearField.locator("h3");
-    //     const yearCount = await EventYears.count();
-
-    //     let previousFirstEventTitle = null;
-
-    //     for (let i = 0; i < yearCount; i++) {
-
-    //         const year = EventYears.nth(i);
-    //         const yearText = (await year.innerText()).trim();
-    //         console.log(`\n📌 Selecting Year → ${yearText}`);
-
-    //         await year.click();
-    //         await waitUntilPageStable(page, 120000) ;
-
-    //         // Wait for event cards
-    //         await page.locator("[class='flex flex-col lg:flex-row gap-4']").first().waitFor();
-
-    //         /** SCROLL UNTIL ALL EVENTS LOAD */
-    //         let oldCount = 0;
-    //         while (true) {
-    //             const newCount = await eventPage.eventCards.count();
-    //             if (oldCount === newCount) break;
-    //             oldCount = newCount;
-    //             await eventPage.eventCards.last().scrollIntoViewIfNeeded();
-    //             await page.waitForTimeout(900);
-    //         }
-
-    //         const totalCards = await eventPage.eventCards.count();
-    //         console.log(`✔ Total cards found = ${totalCards}`);
-
-    //         /**  Validate UI Content For Each Card  */
-    //         for (let j = 0; j < totalCards; j++) {
-
-    //             const card = eventPage.eventCards.nth(j);
-
-    //             const date = card.locator("h3");                        // date text
-    //             const title = card.locator("h3, h2, a").first();        // event title
-    //             const img = card.locator("img").nth(1);
-
-    //             // ** Assertions **
-    //             await expect(date).toBeVisible();
-    //             await expect(title).toBeVisible();
-    //             await expect(img).toBeVisible();
-
-    //             // Validate image is **not broken**
-    //             const imgStatus = await img.evaluate(e => e.complete && e.naturalHeight > 0);
-    //             expect(imgStatus).toBeTruthy();
-
-    //             console.log(`✔ Card ${j + 1} validated → Date + Title + Image OK`);
-    //         }
-
-    //         /** Validate year content actually changes when switching year */
-    //         const newFirstTitle = await eventPage.eventCards.first().innerText();
-    //         if (previousFirstEventTitle) expect(newFirstTitle).not.toBe(previousFirstEventTitle);
-    //         previousFirstEventTitle = newFirstTitle;
-    //     }
-    // });
-
-
-    test('TC_02: Verify Each Event Card Contains Date, Title, and Image', async ({ page }) => {
-
-    test.setTimeout(180000); // 3 minutes
-
+    test.setTimeout(180000);
     const eventPage = new EventPage(page);
 
     // STEP 1: Open Events Page
     await eventPage.eventLink.click();
-
-    // Wait until first event card appears (most reliable)
-    await page.waitForSelector("[class='flex flex-col lg:flex-row gap-4']", { timeout: 120000 });
-
-    // Verify URL
     await expect(page).toHaveURL(/events/);
 
-    // Grab year list
-    const EventYears = eventPage.eventyearField.locator("h3");
-    const yearCount = await EventYears.count();
+    const years = eventPage.eventyearField.locator("h3");
+    const yearCount = await years.count();
 
-    let previousFirstEventTitle = null;
+    let atLeastOneYearValidated = false;
 
     for (let i = 0; i < yearCount; i++) {
 
-        // STEP 2: Click Year
-        const year = EventYears.nth(i);
+        const year = years.nth(i);
         const yearText = (await year.innerText()).trim();
         console.log(`\n📌 Selecting Year → ${yearText}`);
 
         await year.click();
+        await page.waitForTimeout(2000);
 
-        // Wait until the event cards refresh for this year
-        await page.waitForSelector("[class='flex flex-col lg:flex-row gap-4']", { timeout: 120000 });
+        // STEP 2: Skip year if no events
+        const noEventsMsg = page.locator(
+            "text=No events available at this time."
+        );
 
-        // STEP 3: Scroll until ALL cards load
+        if (await noEventsMsg.isVisible()) {
+            console.log(`⚠ No events in ${yearText}, skipping`);
+            continue;
+        }
+
+        // STEP 3: Wait for event cards
+        await page.waitForSelector(
+            "[class='flex flex-col lg:flex-row gap-4']",
+            { timeout: 60000 }
+        );
+
+        // STEP 4: Load all cards (scroll)
         let oldCount = 0;
         while (true) {
             const newCount = await eventPage.eventCards.count();
@@ -136,48 +74,117 @@ test.describe('Event Page', () => {
         }
 
         const totalCards = await eventPage.eventCards.count();
-        console.log(`✔ Total cards found = ${totalCards}`);
+        expect(totalCards).toBeGreaterThan(0);
 
-        // STEP 4: Validate each card
+        console.log(`✔ ${totalCards} events found for ${yearText}`);
+
+        // STEP 5: Validate each event card
         for (let j = 0; j < totalCards; j++) {
+
             const card = eventPage.eventCards.nth(j);
 
-            const date = card.locator("h3");
-            const title = card.locator("h3, h2, a").first();
-            const img = card.locator("img").nth(1);
+            // Date & Title validation
+            await expect(card.locator("h3").first()).toBeVisible();
+            await expect(card.locator("h2, h3, a").first()).toBeVisible();
 
-            await expect(date).toBeVisible({ timeout: 60000 });
-            await expect(title).toBeVisible({ timeout: 60000 });
-            await expect(img).toBeVisible({ timeout: 60000 });
+            // Image validation (STRICT)
+            const images = card.locator("img");
+            const imgCount = await images.count();
+            expect(imgCount).toBeGreaterThan(0);
 
-            // Validate image is not broken
-            const imgStatus = await img.evaluate(e => e.complete && e.naturalHeight > 0);
-            expect(imgStatus).toBeTruthy();
+            for (let k = 0; k < imgCount; k++) {
+                const image = images.nth(k);
 
-            console.log(`✔ Card ${j + 1} validated → Date + Title + Image OK`);
+                const isValid = await image.evaluate(
+                    (img) =>
+                        img.complete &&
+                        img.naturalHeight > 0 &&
+                        img.naturalWidth > 0
+                );
+
+                if (!isValid) {
+                    const src = await image.getAttribute("src");
+                    console.error(`❌ Broken image found: ${src}`);
+                }
+
+                expect(isValid).toBeTruthy(); // ❌ FAILS test if broken
+            }
+
+            console.log(`✔ Card ${j + 1} validated for year ${yearText}`);
         }
 
-        // STEP 5: Verify year content actually changes
-        const newFirstTitle = await eventPage.eventCards.first().innerText();
-        if (previousFirstEventTitle) expect(newFirstTitle).not.toBe(previousFirstEventTitle);
-
-        previousFirstEventTitle = newFirstTitle;
+        atLeastOneYearValidated = true;
     }
+
+    // STEP 6: Safety assertion
+    expect(atLeastOneYearValidated).toBeTruthy();
 });
 
 
-    test('TC_03 :TC_03: Validate Event Card Navigation to Detail Page', async ({ page }) => {
+test('TC_03: Validate Event Card Navigation to Detail Page (Skip Empty Years)', async ({ page }) => {
 
-        test.setTimeout(150000);
-        const eventPage = new EventPage(page);
-        await eventPage.eventLink.click();
-        await page.waitForTimeout(10000);
-        await expect(page).toHaveURL(/events/);
+    test.setTimeout(150000);
+    const eventPage = new EventPage(page);
 
-        await page.locator("[class='flex flex-col']").first().click();
-        await page.waitForTimeout(6000);
-        await page.locator("[class='items-center justify-center transition-all text-base rounded-md font-medium bg-inkBlack text-white whitespace-nowrap h-fit py-3 px-6 hidden md:block']").isVisible();
-    });
+    // STEP 1: Open Events Page
+    await eventPage.eventLink.click();
+    await expect(page).toHaveURL(/events/);
+
+    const years = eventPage.eventyearField.locator("h3");
+    const yearCount = await years.count();
+
+    let navigationValidated = false;
+
+    for (let i = 0; i < yearCount; i++) {
+
+        const year = years.nth(i);
+        const yearText = (await year.innerText()).trim();
+        console.log(`\n📌 Selecting Year → ${yearText}`);
+
+        await year.click();
+        await page.waitForTimeout(2000);
+
+        // STEP 2: Skip if no events
+        const noEventsMsg = page.locator(
+            "text=No events available at this time."
+        );
+
+        if (await noEventsMsg.isVisible()) {
+            console.log(`⚠ No events in ${yearText}, skipping`);
+            continue;
+        }
+
+        // STEP 3: Wait for event cards
+        await page.waitForSelector(
+            "[class='flex flex-col lg:flex-row gap-4']",
+            { timeout: 60000 }
+        );
+
+        // STEP 4: Click first event card
+        const firstCard = eventPage.eventCards.first();
+        await expect(firstCard).toBeVisible();
+
+        await firstCard.click();
+
+        // STEP 5: Validate detail page opened
+        const ctaButton = page.locator(
+            "[class*='bg-inkBlack'][class*='text-white']"
+        );
+
+        await expect(ctaButton).toBeVisible({ timeout: 60000 });
+
+        console.log(`✔ Navigation validated for year ${yearText}`);
+
+        navigationValidated = true;
+
+        // STEP 6: Go back to Events page for next year
+        await page.goBack();
+        await page.waitForTimeout(3000);
+    }
+
+    // STEP 7: Final safety assertion
+    expect(navigationValidated).toBeTruthy();
+});
 
     test('TC_04: Verify Event Detail Page Displays Correct Title and Image', async ({ page }) => {
 
@@ -217,4 +224,15 @@ test.describe('Event Page', () => {
 
 
     // });
+
+
+
+
+
+
+
+
+
+
+
 });

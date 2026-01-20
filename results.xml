@@ -1,633 +1,189 @@
-<testsuites id="" name="" tests="192" failures="12" skipped="2" errors="0" time="3427.722119">
-<testsuite name="Events.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="IND-Chrome" tests="4" failures="0" skipped="0" time="614.423" errors="0">
-<testcase name="Event Page › TC_01: Verify Events Page Loads Successfully" classname="Events.spec.js" time="103.538">
+<testsuites id="" name="" tests="4" failures="1" skipped="0" errors="0" time="188.10276199999998">
+<testsuite name="Events.spec.js" timestamp="2026-01-20T09:50:46.416Z" hostname="IND-Chrome" tests="1" failures="0" skipped="0" time="113.911" errors="0">
+<testcase name="Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Valid Images" classname="Events.spec.js" time="113.911">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|test-results\Events-Event-Page-TC-01-Ve-f9fec-nts-Page-Loads-Successfully-IND-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-01-Ve-f9fec-nts-Page-Loads-Successfully-IND-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-01-Ve-f9fec-nts-Page-Loads-Successfully-IND-Chrome\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Image" classname="Events.spec.js" time="192.393">
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-IND-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-IND-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-IND-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-IND-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-IND-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-IND-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-IND-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-IND-Chrome-retry1\trace.zip]]
-
 📌 Selecting Year → 2026
-✔ Total cards found = 1
-✔ Card 1 validated → Date + Title + Image OK
+✔ 3 events found for 2026
+✔ Card 1 validated for year 2026
+✔ Card 2 validated for year 2026
+✔ Card 3 validated for year 2026
 
 📌 Selecting Year → 2025
-✔ Total cards found = 39
-✔ Card 1 validated → Date + Title + Image OK
-✔ Card 2 validated → Date + Title + Image OK
-✔ Card 3 validated → Date + Title + Image OK
-✔ Card 4 validated → Date + Title + Image OK
-✔ Card 5 validated → Date + Title + Image OK
-✔ Card 6 validated → Date + Title + Image OK
-✔ Card 7 validated → Date + Title + Image OK
-✔ Card 8 validated → Date + Title + Image OK
-✔ Card 9 validated → Date + Title + Image OK
-✔ Card 10 validated → Date + Title + Image OK
-✔ Card 11 validated → Date + Title + Image OK
-✔ Card 12 validated → Date + Title + Image OK
-✔ Card 13 validated → Date + Title + Image OK
-✔ Card 14 validated → Date + Title + Image OK
-✔ Card 15 validated → Date + Title + Image OK
-✔ Card 16 validated → Date + Title + Image OK
-✔ Card 17 validated → Date + Title + Image OK
-✔ Card 18 validated → Date + Title + Image OK
-✔ Card 19 validated → Date + Title + Image OK
-✔ Card 20 validated → Date + Title + Image OK
-✔ Card 21 validated → Date + Title + Image OK
-✔ Card 22 validated → Date + Title + Image OK
-✔ Card 23 validated → Date + Title + Image OK
-✔ Card 24 validated → Date + Title + Image OK
-✔ Card 25 validated → Date + Title + Image OK
-✔ Card 26 validated → Date + Title + Image OK
-✔ Card 27 validated → Date + Title + Image OK
-✔ Card 28 validated → Date + Title + Image OK
-✔ Card 29 validated → Date + Title + Image OK
-✔ Card 30 validated → Date + Title + Image OK
-✔ Card 31 validated → Date + Title + Image OK
-✔ Card 32 validated → Date + Title + Image OK
-✔ Card 33 validated → Date + Title + Image OK
-✔ Card 34 validated → Date + Title + Image OK
-✔ Card 35 validated → Date + Title + Image OK
-✔ Card 36 validated → Date + Title + Image OK
-✔ Card 37 validated → Date + Title + Image OK
-✔ Card 38 validated → Date + Title + Image OK
-✔ Card 39 validated → Date + Title + Image OK
+✔ 39 events found for 2025
+✔ Card 1 validated for year 2025
+✔ Card 2 validated for year 2025
+✔ Card 3 validated for year 2025
+✔ Card 4 validated for year 2025
+✔ Card 5 validated for year 2025
+✔ Card 6 validated for year 2025
+✔ Card 7 validated for year 2025
+✔ Card 8 validated for year 2025
+✔ Card 9 validated for year 2025
+✔ Card 10 validated for year 2025
+✔ Card 11 validated for year 2025
+✔ Card 12 validated for year 2025
+✔ Card 13 validated for year 2025
+✔ Card 14 validated for year 2025
+✔ Card 15 validated for year 2025
+✔ Card 16 validated for year 2025
+✔ Card 17 validated for year 2025
+✔ Card 18 validated for year 2025
+✔ Card 19 validated for year 2025
+✔ Card 20 validated for year 2025
+✔ Card 21 validated for year 2025
+✔ Card 22 validated for year 2025
+✔ Card 23 validated for year 2025
+✔ Card 24 validated for year 2025
+✔ Card 25 validated for year 2025
+✔ Card 26 validated for year 2025
+✔ Card 27 validated for year 2025
+✔ Card 28 validated for year 2025
+✔ Card 29 validated for year 2025
+✔ Card 30 validated for year 2025
+✔ Card 31 validated for year 2025
+✔ Card 32 validated for year 2025
+✔ Card 33 validated for year 2025
+✔ Card 34 validated for year 2025
+✔ Card 35 validated for year 2025
+✔ Card 36 validated for year 2025
+✔ Card 37 validated for year 2025
+✔ Card 38 validated for year 2025
+✔ Card 39 validated for year 2025
 
 📌 Selecting Year → 2024
-✔ Total cards found = 42
-✔ Card 1 validated → Date + Title + Image OK
-✔ Card 2 validated → Date + Title + Image OK
-✔ Card 3 validated → Date + Title + Image OK
-✔ Card 4 validated → Date + Title + Image OK
-✔ Card 5 validated → Date + Title + Image OK
-✔ Card 6 validated → Date + Title + Image OK
-✔ Card 7 validated → Date + Title + Image OK
-✔ Card 8 validated → Date + Title + Image OK
-✔ Card 9 validated → Date + Title + Image OK
-✔ Card 10 validated → Date + Title + Image OK
-✔ Card 11 validated → Date + Title + Image OK
-✔ Card 12 validated → Date + Title + Image OK
-✔ Card 13 validated → Date + Title + Image OK
-✔ Card 14 validated → Date + Title + Image OK
-✔ Card 15 validated → Date + Title + Image OK
-✔ Card 16 validated → Date + Title + Image OK
-✔ Card 17 validated → Date + Title + Image OK
-✔ Card 18 validated → Date + Title + Image OK
-✔ Card 19 validated → Date + Title + Image OK
-✔ Card 20 validated → Date + Title + Image OK
-✔ Card 21 validated → Date + Title + Image OK
-✔ Card 22 validated → Date + Title + Image OK
-✔ Card 23 validated → Date + Title + Image OK
-✔ Card 24 validated → Date + Title + Image OK
-✔ Card 25 validated → Date + Title + Image OK
-✔ Card 26 validated → Date + Title + Image OK
-✔ Card 27 validated → Date + Title + Image OK
-✔ Card 28 validated → Date + Title + Image OK
-✔ Card 29 validated → Date + Title + Image OK
-✔ Card 30 validated → Date + Title + Image OK
-✔ Card 31 validated → Date + Title + Image OK
-✔ Card 32 validated → Date + Title + Image OK
-✔ Card 33 validated → Date + Title + Image OK
-✔ Card 34 validated → Date + Title + Image OK
-✔ Card 35 validated → Date + Title + Image OK
-✔ Card 36 validated → Date + Title + Image OK
-✔ Card 37 validated → Date + Title + Image OK
-✔ Card 38 validated → Date + Title + Image OK
-✔ Card 39 validated → Date + Title + Image OK
-✔ Card 40 validated → Date + Title + Image OK
-✔ Card 41 validated → Date + Title + Image OK
-✔ Card 42 validated → Date + Title + Image OK
+✔ 42 events found for 2024
+✔ Card 1 validated for year 2024
+✔ Card 2 validated for year 2024
+✔ Card 3 validated for year 2024
+✔ Card 4 validated for year 2024
+✔ Card 5 validated for year 2024
+✔ Card 6 validated for year 2024
+✔ Card 7 validated for year 2024
+✔ Card 8 validated for year 2024
+✔ Card 9 validated for year 2024
+✔ Card 10 validated for year 2024
+✔ Card 11 validated for year 2024
+✔ Card 12 validated for year 2024
+✔ Card 13 validated for year 2024
+✔ Card 14 validated for year 2024
+✔ Card 15 validated for year 2024
+✔ Card 16 validated for year 2024
+✔ Card 17 validated for year 2024
+✔ Card 18 validated for year 2024
+✔ Card 19 validated for year 2024
+✔ Card 20 validated for year 2024
+✔ Card 21 validated for year 2024
+✔ Card 22 validated for year 2024
+✔ Card 23 validated for year 2024
+✔ Card 24 validated for year 2024
+✔ Card 25 validated for year 2024
+✔ Card 26 validated for year 2024
+✔ Card 27 validated for year 2024
+✔ Card 28 validated for year 2024
+✔ Card 29 validated for year 2024
+✔ Card 30 validated for year 2024
+✔ Card 31 validated for year 2024
+✔ Card 32 validated for year 2024
+✔ Card 33 validated for year 2024
+✔ Card 34 validated for year 2024
+✔ Card 35 validated for year 2024
+✔ Card 36 validated for year 2024
+✔ Card 37 validated for year 2024
+✔ Card 38 validated for year 2024
+✔ Card 39 validated for year 2024
+✔ Card 40 validated for year 2024
+✔ Card 41 validated for year 2024
+✔ Card 42 validated for year 2024
 
 📌 Selecting Year → 2023
-✔ Total cards found = 10
-✔ Card 1 validated → Date + Title + Image OK
-✔ Card 2 validated → Date + Title + Image OK
-✔ Card 3 validated → Date + Title + Image OK
-✔ Card 4 validated → Date + Title + Image OK
-✔ Card 5 validated → Date + Title + Image OK
-✔ Card 6 validated → Date + Title + Image OK
-✔ Card 7 validated → Date + Title + Image OK
-✔ Card 8 validated → Date + Title + Image OK
-✔ Card 9 validated → Date + Title + Image OK
-✔ Card 10 validated → Date + Title + Image OK
-]]>
-</system-out>
-</testcase>
-<testcase name="Event Page › TC_03 :TC_03: Validate Event Card Navigation to Detail Page" classname="Events.spec.js" time="155.137">
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-IND-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-IND-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-IND-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-IND-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-IND-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-IND-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-IND-Chrome-retry1\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Event Page › TC_04: Verify Event Detail Page Displays Correct Title and Image" classname="Events.spec.js" time="163.355">
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-IND-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-IND-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-IND-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-IND-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-IND-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-IND-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-IND-Chrome-retry1\trace.zip]]
-Image alt text is:People Matters TechHR Pulse Mumbai
-]]>
-</system-out>
-</testcase>
-</testsuite>
-<testsuite name="HomePage.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="IND-Chrome" tests="22" failures="1" skipped="0" time="992.608" errors="0">
-<testcase name="Home Page › TC_01 : Verify Home Page Title is Displayed" classname="HomePage.spec.js" time="39.486">
-</testcase>
-<testcase name="Home Page › TC-02 : Verify Logo is visible &amp; clickable" classname="HomePage.spec.js" time="44.723">
-<system-out>
-<![CDATA[Current URL: https://www.peoplematters.in/category/strategy
-Logo clicked successfully, navigated back to Home Page: https://www.peoplematters.in
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_03 : Verify Home Page Returns 200 Status Code" classname="HomePage.spec.js" time="27.245">
-</testcase>
-<testcase name="Home Page › TC_04 : Verify AMP Version Exists for Article Page" classname="HomePage.spec.js" time="36.876">
-</testcase>
-<testcase name="Home Page › TC_05 : Verify robots.txt file is Accessible &amp; Configured Properly" classname="HomePage.spec.js" time="24.548">
-</testcase>
-<testcase name="Home Page › TC_06 : Verify sitemap.xml is Accessible and Contains Valid XML Data" classname="HomePage.spec.js" time="29.602">
-</testcase>
-<testcase name="Home Page › TC_08 : Verify All Category Pages Return HTTP Status 200" classname="HomePage.spec.js" time="29.195">
-<system-out>
-<![CDATA[
-🔍 Checking [33m10[39m category URLs...
-
-✅ https://www.peoplematters.in/category/strategy → 200 OK
-✅ https://www.peoplematters.in/category/talent-acquisition → 200 OK
-✅ https://www.peoplematters.in/category/rewards-and-performance → 200 OK
-✅ https://www.peoplematters.in/category/culture → 200 OK
-✅ https://www.peoplematters.in/category/technology → 200 OK
-✅ https://www.peoplematters.in/category/learning-and-development → 200 OK
-✅ https://www.peoplematters.in/events → 200 OK
-✅ https://www.peoplematters.in/podcast → 200 OK
-✅ https://www.peoplematters.in/research → 200 OK
-✅ https://www.peoplematters.in/videos → 200 OK
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_09 : Validate Social Media Footer Links are Working" classname="HomePage.spec.js" time="163.162">
-<system-out>
-<![CDATA[ failed link is: https://www.facebook.com/PeopleMatters
-Successfully navigated to: https://www.facebook.com/PeopleMatters
- failed link is: https://www.instagram.com/peoplematters/
-Successfully navigated to: https://www.instagram.com/peoplematters/
- failed link is: https://x.com/PeopleMatters2
-Successfully navigated to: https://x.com/PeopleMatters2
- failed link is: https://www.youtube.com/channel/UCDH4bXLnQ5_-HasjJsP2Dew
-Successfully navigated to: https://www.youtube.com/channel/UCDH4bXLnQ5_-HasjJsP2Dew
- failed link is: https://www.whatsapp.com/channel/0029VadjVKf0AgWIpYe2d81k
-Successfully navigated to: https://www.whatsapp.com/channel/0029VadjVKf0AgWIpYe2d81k
- failed link is: https://news.google.com/publications/CAAqLAgKIiZDQklTRmdnTWFoSUtFSEJsYjNCc1pXMWhkSFJsY25NdWFXNG9BQVAB?hl=en-IN&gl=IN&ceid=IN:en
-Successfully navigated to: https://news.google.com/publications/CAAqLAgKIiZDQklTRmdnTWFoSUtFSEJsYjNCc1pXMWhkSFJsY25NdWFXNG9BQVAB?hl=en-IN&gl=IN&ceid=IN:en
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_10 : Validate Footer Menu Links Return 200 Status Code" classname="HomePage.spec.js" time="31.813">
-<system-out>
-<![CDATA[
-🔍 Total Footer Links Found: 21
-
-📌 URL Collected: https://www.peoplematters.in/about-us
-📌 URL Collected: https://www.peoplematters.in/advertise-with-us
-📌 URL Collected: https://www.peoplematters.in/become-sponsor
-📌 URL Collected: https://www.peoplematters.in/category/strategy/economy-policy
-📌 URL Collected: https://www.peoplematters.in/category/strategy/business
-📌 URL Collected: https://www.peoplematters.in/category/strategy/strategic-hr
-📌 URL Collected: https://www.peoplematters.in/category/strategy/funding-investment
-📌 URL Collected: https://www.peoplematters.in/category/strategy/sustainability-and-esg
-📌 URL Collected: https://www.peoplematters.in/category/talent-acquisition/appointments
-📌 URL Collected: https://www.peoplematters.in/category/talent-acquisition/employee-value-proposition
-📌 URL Collected: https://www.peoplematters.in/category/talent-acquisition/recruiting-and-onboarding
-📌 URL Collected: https://www.peoplematters.in/category/rewards-and-performance/compensation-benefits
-📌 URL Collected: https://www.peoplematters.in/category/rewards-and-performance/wellbeing
-📌 URL Collected: https://www.peoplematters.in/category/rewards-and-performance/performance-management
-📌 URL Collected: https://www.peoplematters.in/category/culture/employee-engagement
-📌 URL Collected: https://www.peoplematters.in/category/culture/employee-relations
-📌 URL Collected: https://www.peoplematters.in/category/culture/organisational-culture
-📌 URL Collected: https://www.peoplematters.in/category/culture/diversity-equity-inclusion
-📌 URL Collected: https://www.peoplematters.in/category/technology-outsourcing/ai-and-emerging-tech
-📌 URL Collected: https://www.peoplematters.in/category/technology-outsourcing/hr-technology
-📌 URL Collected: https://www.peoplematters.in/category/technology-outsourcing/talent-analytics
-
-🚀 Starting Status Check for 21 Footer URLs...
-
-✅ https://www.peoplematters.in/about-us → 200 OK
-✅ https://www.peoplematters.in/advertise-with-us → 200 OK
-✅ https://www.peoplematters.in/become-sponsor → 200 OK
-✅ https://www.peoplematters.in/category/strategy/economy-policy → 200 OK
-✅ https://www.peoplematters.in/category/strategy/business → 200 OK
-✅ https://www.peoplematters.in/category/strategy/strategic-hr → 200 OK
-✅ https://www.peoplematters.in/category/strategy/funding-investment → 200 OK
-✅ https://www.peoplematters.in/category/strategy/sustainability-and-esg → 200 OK
-✅ https://www.peoplematters.in/category/talent-acquisition/appointments → 200 OK
-✅ https://www.peoplematters.in/category/talent-acquisition/employee-value-proposition → 200 OK
-✅ https://www.peoplematters.in/category/talent-acquisition/recruiting-and-onboarding → 200 OK
-✅ https://www.peoplematters.in/category/rewards-and-performance/compensation-benefits → 200 OK
-✅ https://www.peoplematters.in/category/rewards-and-performance/wellbeing → 200 OK
-✅ https://www.peoplematters.in/category/rewards-and-performance/performance-management → 200 OK
-✅ https://www.peoplematters.in/category/culture/employee-engagement → 200 OK
-✅ https://www.peoplematters.in/category/culture/employee-relations → 200 OK
-✅ https://www.peoplematters.in/category/culture/organisational-culture → 200 OK
-✅ https://www.peoplematters.in/category/culture/diversity-equity-inclusion → 200 OK
-✅ https://www.peoplematters.in/category/technology-outsourcing/ai-and-emerging-tech → 200 OK
-✅ https://www.peoplematters.in/category/technology-outsourcing/hr-technology → 200 OK
-✅ https://www.peoplematters.in/category/technology-outsourcing/talent-analytics → 200 OK
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_11 : Validate &quot;View All&quot; Button Navigates to Business Outreach Page (Status 200)" classname="HomePage.spec.js" time="32.029">
-<system-out>
-<![CDATA[[33m200[39m status code for https://www.peoplematters.in/brand-reachout
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_12 : Verify Article Page Loads Successfully with HTTP 200." classname="HomePage.spec.js" time="34.563">
-<system-out>
-<![CDATA[Opening article: What India’s next logistics workforce looks like, through a CHRO’s lens
-Navigated URL: https://www.peoplematters.in/article/talent-management/what-indias-next-logistics-workforce-looks-like-through-a-chros-lens-47943
-Status code: [33m200[39m for https://www.peoplematters.in/article/talent-management/what-indias-next-logistics-workforce-looks-like-through-a-chros-lens-47943
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_13 : Verify Article Page Title is Displayed." classname="HomePage.spec.js" time="40.514">
-</testcase>
-<testcase name="Home Page › TC_14 : Verify Author Name is Visible and Clickable." classname="HomePage.spec.js" time="56.368">
-<system-out>
-<![CDATA[[33m200[39m status code for https://www.peoplematters.in/author/samriddhi-srivastava
-[33m200[39m status code for https://www.peoplematters.in/author/samriddhi-srivastava
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_15 : Verify Social Media Share Icons are Visible on Article Page." classname="HomePage.spec.js" time="35.66">
-</testcase>
-<testcase name="Home Page › TC_16 : Verify Topic Tags Render Properly on Article Page" classname="HomePage.spec.js" time="30.346">
-<system-out>
-<![CDATA[Topic tag 1: #Talent Management
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_17 : Verify Topic Tag Navigation Loads with Status 200" classname="HomePage.spec.js" time="39.973">
-<system-out>
-<![CDATA[Total Topic Tags Found: [33m1[39m
-Clicking on topic tag: #Talent Management
-[33m200[39m status code for https://www.peoplematters.in/tag/talent-management
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_18 : Validate Redirect from /videos/index to /videos Works Correctly" classname="HomePage.spec.js" time="105.118">
-<failure message="HomePage.spec.js:333:3 TC_18 : Validate Redirect from /videos/index to /videos Works Correctly" type="FAILURE">
-<![CDATA[  [IND-Chrome] › HomePage.spec.js:333:3 › Home Page › TC_18 : Validate Redirect from /videos/index to /videos Works Correctly 
-
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
-
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
-
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry1\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry1\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry1\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry1\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry1\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
-
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry2\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry2\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry2\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry2\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry2\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry1\trace.zip]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-IND-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_19 : Validate Our Product links open correctly" classname="HomePage.spec.js" time="50.761">
-<system-out>
-<![CDATA[
-🔍 Total Our Product Links Found: 3
-
-
-➡ Checking Link 1: https://shrparesearch.peoplemattersglobal.com/
-↪ SAME TAB → https://www.peoplematters.in/
-✅ Link opened successfully in same tab: https://www.peoplematters.in/
-
-➡ Checking Link 2: https://www.pmoctopus.ai/
-↪ SAME TAB → https://www.peoplematters.in/
-✅ Link opened successfully in same tab: https://www.peoplematters.in/
-
-➡ Checking Link 3: https://www.youtube.com/playlist?list=PLj-piXayi-sz3-upVRsvJpdWyP8emUyrA
-↪ SAME TAB → https://www.peoplematters.in/
-✅ Link opened successfully in same tab: https://www.peoplematters.in/
-
-🎉 All product links validated successfully!
-
-total links checked: [33m3[39m
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_20 : Validate in NPS rating images are not broken }) =&gt; {" classname="HomePage.spec.js" time="37.149">
-<system-out>
-<![CDATA[Total NPS Rating Images Found: 5
-Checking image 1: https://assets.peoplematters.in/images/bd85de29-c3da-44ac-9158-76125db80141.jpg
-Image 1 is valid with status: 200
-Checking image 2: https://assets.peoplematters.in/images/c380b69c-3cdf-47e7-a686-fd6dff53adde.jpg
-Image 2 is valid with status: 200
-Checking image 3: https://assets.peoplematters.in/images/2d8c48ce-8815-4cd1-b8aa-540a6772b4dd.jpg
-Image 3 is valid with status: 200
-Checking image 4: https://assets.peoplematters.in/images/38698357-dc99-404c-a376-451db6831dc2.jpg
-Image 4 is valid with status: 200
-Checking image 5: https://assets.peoplematters.in/images/04f3954c-94c9-4f0b-93a5-90d2d47e4476.jpg
-Image 5 is valid with status: 200
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_21 : Validate author page loads with satus code 200" classname="HomePage.spec.js" time="34.011">
-<system-out>
-<![CDATA[[33m200[39m status code for https://www.peoplematters.in/author/samriddhi-srivastava
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_22 : Validate author page author name and image is displayed correctly" classname="HomePage.spec.js" time="34.522">
-<system-out>
-<![CDATA[Author Name: Samriddhi Srivastava.
-Author image src: https://assets.peoplematters.in/images/users/profiles/user-4667-863440fa-5a18-4da5-b6fc-537b72be4f79.png
-Author image is valid with status: 200
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_23 : Validate article is displayed in contribution section in author page" classname="HomePage.spec.js" time="34.944">
-</testcase>
-</testsuite>
-<testsuite name="Podcast.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="IND-Chrome" tests="8" failures="0" skipped="0" time="495.286" errors="0">
-<testcase name="Podcast Page › TC_01: Verify Podcast Page Loads Successfully" classname="Podcast.spec.js" time="30.807">
-</testcase>
-<testcase name="Podcast Page › TC_02: Verify Podcast Intro Text and Image Are Visible" classname="Podcast.spec.js" time="30.898">
-<system-out>
-<![CDATA['Podcast Intro Text:',[object Promise]
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_03: Verify Season Blocks Are Visible and Season Navigation Works" classname="Podcast.spec.js" time="50.779">
-<system-out>
-<![CDATA[Podcast Page URL is: https://www.peoplematters.in/podcast/season-4-the-chro-worldview
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_04: Verify Episode Card Details Are Displayed for All Seasons" classname="Podcast.spec.js" time="175.734">
-</testcase>
-<testcase name="Podcast Page › TC_05: Validate each GO TO EPISODE button navigation from each card For All Seasons" classname="Podcast.spec.js" time="72.872">
-</testcase>
-<testcase name="Podcast Page › TC_06: Verify Podcast Detail Page Displays Correct Title and Image" classname="Podcast.spec.js" time="41.665">
-<system-out>
-<![CDATA[Card Title:   EP 2: A Commitment To Build Careers
-Detail Page: EP 2: A Commitment To Build Careers
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_07: Verify Podcast Spotify player is visible on podcast detail page" classname="Podcast.spec.js" time="41.934">
-</testcase>
-<testcase name="Podcast Page › TC_08 : Validate social media share icons are visible on podcast  page." classname="Podcast.spec.js" time="50.597">
-</testcase>
-</testsuite>
-<testsuite name="Research.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="IND-Chrome" tests="9" failures="0" skipped="0" time="712.231" errors="0">
-<testcase name="Research Page › TC_01: Verify Research Page Loads Successfully" classname="Research.spec.js" time="34.216">
-</testcase>
-<testcase name="Research Page › TC_02: Verify All Section Labels Are Visible on Research Page" classname="Research.spec.js" time="36.228">
-<system-out>
-<![CDATA[Total section labels found: 4
-Section Label 1: PEOPLE MATTERS RESEARCH
-Section Label 2: POPULAR PEOPLE MATTERS RESEARCH RESOURCES
-Section Label 3: CO-BRANDED RESEARCH
-Section Label 4: POPULAR CO-BRANDED RESEARCH
-]]>
-</system-out>
-</testcase>
-<testcase name="Research Page › TC_03: Verify All Research Articles Navigate Correctly to Detail Pages" classname="Research.spec.js" time="284.444">
-</testcase>
-<testcase name="Research Page › TC_04: Verify Article Headline and Cover Image Are Visible on Research Detail Page" classname="Research.spec.js" time="40.249">
-</testcase>
-<testcase name="Research Page › TC_05: Verify Author Name and Author Image Are Visible on Research Detail Page " classname="Research.spec.js" time="46.176">
-</testcase>
-<testcase name="Research Page › TC_06: Verify Publish Date Is Visible on Research Detail Page" classname="Research.spec.js" time="44.444">
-</testcase>
-<testcase name="Research Page › TC_08: Verify WhatsApp “Join Us” Button Opens WhatsApp Page" classname="Research.spec.js" time="47">
-</testcase>
-<testcase name="Research Page › TC_09: Verify “Follow Us on Google News” Button Opens Correct Page" classname="Research.spec.js" time="52.635">
-</testcase>
-<testcase name="Research Page › TC_11: Verify Topics Section Tags Navigate to Correct Topic Pages" classname="Research.spec.js" time="126.839">
-<system-out>
-<![CDATA[Total topic tags found: 4
-Navigating to topic tag: #SHRPA Research
-Comparing Tag: "SHRPA Research" with Title: "SHRPA Research"
-Navigating to topic tag: #PM Research
-Comparing Tag: "PM Research" with Title: "PM Research"
-Navigating to topic tag: #PM Research Report
-Comparing Tag: "PM Research Report" with Title: "PM Research Report"
-Navigating to topic tag: #Post Research
-Comparing Tag: "Post Research" with Title: "Post Research"
+✔ 49 events found for 2023
+✔ Card 1 validated for year 2023
+✔ Card 2 validated for year 2023
+✔ Card 3 validated for year 2023
+✔ Card 4 validated for year 2023
+✔ Card 5 validated for year 2023
+✔ Card 6 validated for year 2023
+✔ Card 7 validated for year 2023
+✔ Card 8 validated for year 2023
+✔ Card 9 validated for year 2023
+✔ Card 10 validated for year 2023
+✔ Card 11 validated for year 2023
+✔ Card 12 validated for year 2023
+✔ Card 13 validated for year 2023
+✔ Card 14 validated for year 2023
+✔ Card 15 validated for year 2023
+✔ Card 16 validated for year 2023
+✔ Card 17 validated for year 2023
+✔ Card 18 validated for year 2023
+✔ Card 19 validated for year 2023
+✔ Card 20 validated for year 2023
+✔ Card 21 validated for year 2023
+✔ Card 22 validated for year 2023
+✔ Card 23 validated for year 2023
+✔ Card 24 validated for year 2023
+✔ Card 25 validated for year 2023
+✔ Card 26 validated for year 2023
+✔ Card 27 validated for year 2023
+✔ Card 28 validated for year 2023
+✔ Card 29 validated for year 2023
+✔ Card 30 validated for year 2023
+✔ Card 31 validated for year 2023
+✔ Card 32 validated for year 2023
+✔ Card 33 validated for year 2023
+✔ Card 34 validated for year 2023
+✔ Card 35 validated for year 2023
+✔ Card 36 validated for year 2023
+✔ Card 37 validated for year 2023
+✔ Card 38 validated for year 2023
+✔ Card 39 validated for year 2023
+✔ Card 40 validated for year 2023
+✔ Card 41 validated for year 2023
+✔ Card 42 validated for year 2023
+✔ Card 43 validated for year 2023
+✔ Card 44 validated for year 2023
+✔ Card 45 validated for year 2023
+✔ Card 46 validated for year 2023
+✔ Card 47 validated for year 2023
+✔ Card 48 validated for year 2023
+✔ Card 49 validated for year 2023
 ]]>
 </system-out>
 </testcase>
 </testsuite>
-<testsuite name="Video.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="IND-Chrome" tests="5" failures="0" skipped="0" time="192.939" errors="0">
-<testcase name="Video Page › TC_01 : Validate Video Page Loads Successfully" classname="Video.spec.js" time="42.256">
-</testcase>
-<testcase name="Video Page › TC_02 : Validate video page title and description is displayed " classname="Video.spec.js" time="34.846">
-</testcase>
-<testcase name="Video Page › TC_03 : Validate All Video Articles Show Play Icon on Thumbnails " classname="Video.spec.js" time="29.01">
-<system-out>
-<![CDATA[Play icon count is: 57
-]]>
-</system-out>
-</testcase>
-<testcase name="Video Page › TC_04 : Validate Footer Section Is Displayed on Video Page" classname="Video.spec.js" time="25.514">
-</testcase>
-<testcase name="Video Page › TC_05 : Validate Video Detail Page Loads with Title and Video Player Visible" classname="Video.spec.js" time="61.313">
-<system-out>
-<![CDATA[Video Detail Title: Reimagining talent strategy: Insights from GCC India Talentscope 2025
-]]>
-</system-out>
-</testcase>
-</testsuite>
-<testsuite name="Events.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="SEA-Chrome" tests="4" failures="1" skipped="0" time="236.795" errors="0">
-<testcase name="Event Page › TC_01: Verify Events Page Loads Successfully" classname="Events.spec.js" time="35.721">
-</testcase>
-<testcase name="Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Image" classname="Events.spec.js" time="119.155">
-<failure message="Events.spec.js:94:5 TC_02: Verify Each Event Card Contains Date, Title, and Image" type="FAILURE">
-<![CDATA[  [SEA-Chrome] › Events.spec.js:94:5 › Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Image 
+<testsuite name="Events.spec.js" timestamp="2026-01-20T09:50:46.416Z" hostname="SEA-Chrome" tests="1" failures="1" skipped="0" time="131.335" errors="0">
+<testcase name="Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Valid Images" classname="Events.spec.js" time="131.335">
+<failure message="Events.spec.js:26:6 TC_02: Verify Each Event Card Contains Date, Title, and Valid Images" type="FAILURE">
+<![CDATA[  [SEA-Chrome] › Events.spec.js:26:6 › Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Valid Images 
 
     Error: expect(received).toBeTruthy()
 
     Received: false
 
-      153 |             // Validate image is not broken
-      154 |             const imgStatus = await img.evaluate(e => e.complete && e.naturalHeight > 0);
-    > 155 |             expect(imgStatus).toBeTruthy();
-          |                               ^
-      156 |
-      157 |             console.log(`✔ Card ${j + 1} validated → Date + Title + Image OK`);
-      158 |         }
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:155:31
+      108 |                 }
+      109 |
+    > 110 |                 expect(isValid).toBeTruthy(); // ❌ FAILS test if broken
+          |                                 ^
+      111 |             }
+      112 |
+      113 |             console.log(`✔ Card ${j + 1} validated for year ${yearText}`);
+        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:110:33
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome\test-failed-1.png
+    ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome\test-failed-1.png
     ────────────────────────────────────────────────────────────────────────────────────────────────
 
     attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome\video.webm
+    ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome\video.webm
     ────────────────────────────────────────────────────────────────────────────────────────────────
 
-    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome\error-context.md
+    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome\error-context.md
 
     attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome\trace.zip
+    ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome\trace.zip
     Usage:
 
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome\trace.zip
+        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome\trace.zip
 
     ────────────────────────────────────────────────────────────────────────────────────────────────
 
@@ -637,30 +193,30 @@ Comparing Tag: "Post Research" with Title: "Post Research"
 
     Received: false
 
-      153 |             // Validate image is not broken
-      154 |             const imgStatus = await img.evaluate(e => e.complete && e.naturalHeight > 0);
-    > 155 |             expect(imgStatus).toBeTruthy();
-          |                               ^
-      156 |
-      157 |             console.log(`✔ Card ${j + 1} validated → Date + Title + Image OK`);
-      158 |         }
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:155:31
+      118 |
+      119 |     // STEP 6: Safety assertion
+    > 120 |     expect(atLeastOneYearValidated).toBeTruthy();
+          |                                     ^
+      121 | });
+      122 |
+      123 |
+        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:120:37
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry1\test-failed-1.png
+    ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry1\test-failed-1.png
     ────────────────────────────────────────────────────────────────────────────────────────────────
 
     attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry1\video.webm
+    ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry1\video.webm
     ────────────────────────────────────────────────────────────────────────────────────────────────
 
-    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry1\error-context.md
+    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry1\error-context.md
 
     attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry1\trace.zip
+    ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry1\trace.zip
     Usage:
 
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry1\trace.zip
+        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry1\trace.zip
 
     ────────────────────────────────────────────────────────────────────────────────────────────────
 
@@ -670,30 +226,30 @@ Comparing Tag: "Post Research" with Title: "Post Research"
 
     Received: false
 
-      153 |             // Validate image is not broken
-      154 |             const imgStatus = await img.evaluate(e => e.complete && e.naturalHeight > 0);
-    > 155 |             expect(imgStatus).toBeTruthy();
-          |                               ^
-      156 |
-      157 |             console.log(`✔ Card ${j + 1} validated → Date + Title + Image OK`);
-      158 |         }
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:155:31
+      108 |                 }
+      109 |
+    > 110 |                 expect(isValid).toBeTruthy(); // ❌ FAILS test if broken
+          |                                 ^
+      111 |             }
+      112 |
+      113 |             console.log(`✔ Card ${j + 1} validated for year ${yearText}`);
+        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:110:33
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry2\test-failed-1.png
+    ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry2\test-failed-1.png
     ────────────────────────────────────────────────────────────────────────────────────────────────
 
     attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry2\video.webm
+    ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry2\video.webm
     ────────────────────────────────────────────────────────────────────────────────────────────────
 
-    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry2\error-context.md
+    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry2\error-context.md
 
     attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry2\trace.zip
+    ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry2\trace.zip
     Usage:
 
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry2\trace.zip
+        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry2\trace.zip
 
     ────────────────────────────────────────────────────────────────────────────────────────────────
 ]]>
@@ -701,2349 +257,164 @@ Comparing Tag: "Post Research" with Title: "Post Research"
 <system-out>
 <![CDATA[
 📌 Selecting Year → 2026
-✔ Total cards found = 1
-✔ Card 1 validated → Date + Title + Image OK
+✔ 1 events found for 2026
+✔ Card 1 validated for year 2026
 
 📌 Selecting Year → 2025
-✔ Total cards found = 11
-✔ Card 1 validated → Date + Title + Image OK
-✔ Card 2 validated → Date + Title + Image OK
-✔ Card 3 validated → Date + Title + Image OK
-✔ Card 4 validated → Date + Title + Image OK
-✔ Card 5 validated → Date + Title + Image OK
-✔ Card 6 validated → Date + Title + Image OK
-✔ Card 7 validated → Date + Title + Image OK
-✔ Card 8 validated → Date + Title + Image OK
-✔ Card 9 validated → Date + Title + Image OK
-✔ Card 10 validated → Date + Title + Image OK
-✔ Card 11 validated → Date + Title + Image OK
+✔ 11 events found for 2025
+✔ Card 1 validated for year 2025
+✔ Card 2 validated for year 2025
+✔ Card 3 validated for year 2025
+✔ Card 4 validated for year 2025
+✔ Card 5 validated for year 2025
+✔ Card 6 validated for year 2025
+✔ Card 7 validated for year 2025
+✔ Card 8 validated for year 2025
+✔ Card 9 validated for year 2025
+✔ Card 10 validated for year 2025
+✔ Card 11 validated for year 2025
 
 📌 Selecting Year → 2024
-✔ Total cards found = 15
-✔ Card 1 validated → Date + Title + Image OK
-✔ Card 2 validated → Date + Title + Image OK
-✔ Card 3 validated → Date + Title + Image OK
-✔ Card 4 validated → Date + Title + Image OK
-✔ Card 5 validated → Date + Title + Image OK
-✔ Card 6 validated → Date + Title + Image OK
-✔ Card 7 validated → Date + Title + Image OK
-✔ Card 8 validated → Date + Title + Image OK
-✔ Card 9 validated → Date + Title + Image OK
+✔ 15 events found for 2024
+✔ Card 1 validated for year 2024
+✔ Card 2 validated for year 2024
+✔ Card 3 validated for year 2024
+✔ Card 4 validated for year 2024
+✔ Card 5 validated for year 2024
+✔ Card 6 validated for year 2024
+✔ Card 7 validated for year 2024
+✔ Card 8 validated for year 2024
+✔ Card 9 validated for year 2024
 
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome\test-failed-1.png]]
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome\test-failed-1.png]]
 
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome\video.webm]]
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome\video.webm]]
 
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome\error-context.md]]
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome\error-context.md]]
 
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome\trace.zip]]
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome\trace.zip]]
+
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry1\trace.zip]]
 
 📌 Selecting Year → 2026
-✔ Total cards found = 1
-✔ Card 1 validated → Date + Title + Image OK
+✔ 1 events found for 2026
+✔ Card 1 validated for year 2026
 
 📌 Selecting Year → 2025
-✔ Total cards found = 11
-✔ Card 1 validated → Date + Title + Image OK
-✔ Card 2 validated → Date + Title + Image OK
-✔ Card 3 validated → Date + Title + Image OK
-✔ Card 4 validated → Date + Title + Image OK
-✔ Card 5 validated → Date + Title + Image OK
-✔ Card 6 validated → Date + Title + Image OK
-✔ Card 7 validated → Date + Title + Image OK
-✔ Card 8 validated → Date + Title + Image OK
-✔ Card 9 validated → Date + Title + Image OK
-✔ Card 10 validated → Date + Title + Image OK
-✔ Card 11 validated → Date + Title + Image OK
+✔ 11 events found for 2025
+✔ Card 1 validated for year 2025
+✔ Card 2 validated for year 2025
+✔ Card 3 validated for year 2025
+✔ Card 4 validated for year 2025
+✔ Card 5 validated for year 2025
+✔ Card 6 validated for year 2025
+✔ Card 7 validated for year 2025
+✔ Card 8 validated for year 2025
+✔ Card 9 validated for year 2025
+✔ Card 10 validated for year 2025
+✔ Card 11 validated for year 2025
 
 📌 Selecting Year → 2024
-✔ Total cards found = 15
-✔ Card 1 validated → Date + Title + Image OK
-✔ Card 2 validated → Date + Title + Image OK
-✔ Card 3 validated → Date + Title + Image OK
-✔ Card 4 validated → Date + Title + Image OK
-✔ Card 5 validated → Date + Title + Image OK
-✔ Card 6 validated → Date + Title + Image OK
-✔ Card 7 validated → Date + Title + Image OK
-✔ Card 8 validated → Date + Title + Image OK
-✔ Card 9 validated → Date + Title + Image OK
+✔ 15 events found for 2024
+✔ Card 1 validated for year 2024
+✔ Card 2 validated for year 2024
+✔ Card 3 validated for year 2024
+✔ Card 4 validated for year 2024
+✔ Card 5 validated for year 2024
+✔ Card 6 validated for year 2024
+✔ Card 7 validated for year 2024
+✔ Card 8 validated for year 2024
+✔ Card 9 validated for year 2024
 
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry1\test-failed-1.png]]
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry2\test-failed-1.png]]
 
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry1\video.webm]]
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry2\video.webm]]
 
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry1\error-context.md]]
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry2\error-context.md]]
 
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry1\trace.zip]]
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-SEA-Chrome-retry2\trace.zip]]
+]]>
+</system-out>
+<system-err>
+<![CDATA[❌ Broken image found: https://assets.peoplematters.in0
+❌ Broken image found: https://assets.peoplematters.in0
+]]>
+</system-err>
+</testcase>
+</testsuite>
+<testsuite name="Events.spec.js" timestamp="2026-01-20T09:50:46.416Z" hostname="ANZ-Chrome" tests="1" failures="0" skipped="0" time="112.266" errors="0">
+<testcase name="Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Valid Images" classname="Events.spec.js" time="112.266">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ANZ-Chrome\test-failed-1.png]]
 
-📌 Selecting Year → 2026
-✔ Total cards found = 1
-✔ Card 1 validated → Date + Title + Image OK
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ANZ-Chrome\video.webm]]
+
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ANZ-Chrome\error-context.md]]
+
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ANZ-Chrome\trace.zip]]
+
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ANZ-Chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ANZ-Chrome-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ANZ-Chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ANZ-Chrome-retry1\trace.zip]]
 
 📌 Selecting Year → 2025
-✔ Total cards found = 11
-✔ Card 1 validated → Date + Title + Image OK
-✔ Card 2 validated → Date + Title + Image OK
-✔ Card 3 validated → Date + Title + Image OK
-✔ Card 4 validated → Date + Title + Image OK
-✔ Card 5 validated → Date + Title + Image OK
-✔ Card 6 validated → Date + Title + Image OK
-✔ Card 7 validated → Date + Title + Image OK
-✔ Card 8 validated → Date + Title + Image OK
-✔ Card 9 validated → Date + Title + Image OK
-✔ Card 10 validated → Date + Title + Image OK
-✔ Card 11 validated → Date + Title + Image OK
+✔ 1 events found for 2025
+✔ Card 1 validated for year 2025
 
 📌 Selecting Year → 2024
-✔ Total cards found = 15
-✔ Card 1 validated → Date + Title + Image OK
-✔ Card 2 validated → Date + Title + Image OK
-✔ Card 3 validated → Date + Title + Image OK
-✔ Card 4 validated → Date + Title + Image OK
-✔ Card 5 validated → Date + Title + Image OK
-✔ Card 6 validated → Date + Title + Image OK
-✔ Card 7 validated → Date + Title + Image OK
-✔ Card 8 validated → Date + Title + Image OK
-✔ Card 9 validated → Date + Title + Image OK
+✔ 4 events found for 2024
+✔ Card 1 validated for year 2024
+✔ Card 2 validated for year 2024
+✔ Card 3 validated for year 2024
+✔ Card 4 validated for year 2024
 
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-SEA-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Event Page › TC_03 :TC_03: Validate Event Card Navigation to Detail Page" classname="Events.spec.js" time="41.174">
-</testcase>
-<testcase name="Event Page › TC_04: Verify Event Detail Page Displays Correct Title and Image" classname="Events.spec.js" time="40.745">
-<system-out>
-<![CDATA[Image alt text is:People Matters TechHR Singapore 2026
+📌 Selecting Year → 2023
+✔ 3 events found for 2023
+✔ Card 1 validated for year 2023
+✔ Card 2 validated for year 2023
+✔ Card 3 validated for year 2023
 ]]>
 </system-out>
 </testcase>
 </testsuite>
-<testsuite name="HomePage.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="SEA-Chrome" tests="22" failures="1" skipped="0" time="932.982" errors="0">
-<testcase name="Home Page › TC_01 : Verify Home Page Title is Displayed" classname="HomePage.spec.js" time="36.356">
-</testcase>
-<testcase name="Home Page › TC-02 : Verify Logo is visible &amp; clickable" classname="HomePage.spec.js" time="41.728">
-<system-out>
-<![CDATA[Current URL: https://sea.peoplemattersglobal.com/category/strategy
-Logo clicked successfully, navigated back to Home Page: https://sea.peoplemattersglobal.com
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_03 : Verify Home Page Returns 200 Status Code" classname="HomePage.spec.js" time="23.981">
-</testcase>
-<testcase name="Home Page › TC_04 : Verify AMP Version Exists for Article Page" classname="HomePage.spec.js" time="35.479">
-</testcase>
-<testcase name="Home Page › TC_05 : Verify robots.txt file is Accessible &amp; Configured Properly" classname="HomePage.spec.js" time="26.385">
-</testcase>
-<testcase name="Home Page › TC_06 : Verify sitemap.xml is Accessible and Contains Valid XML Data" classname="HomePage.spec.js" time="27.398">
-</testcase>
-<testcase name="Home Page › TC_08 : Verify All Category Pages Return HTTP Status 200" classname="HomePage.spec.js" time="27.904">
+<testsuite name="Events.spec.js" timestamp="2026-01-20T09:50:46.416Z" hostname="ME-Chrome" tests="1" failures="0" skipped="0" time="82.174" errors="0">
+<testcase name="Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Valid Images" classname="Events.spec.js" time="82.174">
 <system-out>
 <![CDATA[
-🔍 Checking [33m10[39m category URLs...
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ME-Chrome\test-failed-1.png]]
 
-✅ https://sea.peoplemattersglobal.com/category/strategy → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/talent-acquisition → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/rewards-and-performance → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/culture → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/technology → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/learning-and-development → 200 OK
-✅ https://sea.peoplemattersglobal.com/events → 200 OK
-✅ https://sea.peoplemattersglobal.com/podcast → 200 OK
-✅ https://sea.peoplemattersglobal.com/research → 200 OK
-✅ https://sea.peoplemattersglobal.com/videos → 200 OK
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_09 : Validate Social Media Footer Links are Working" classname="HomePage.spec.js" time="169.479">
-<system-out>
-<![CDATA[ failed link is: https://www.facebook.com/PeopleMattersAPAC
-Successfully navigated to: https://www.facebook.com/PeopleMattersAPAC
- failed link is: https://www.instagram.com/peoplematters/
-Successfully navigated to: https://www.instagram.com/accounts/login/?next=%2Fpeoplematters%2F&source=omni_redirect
- failed link is: https://x.com/PeopleMatters2
-Successfully navigated to: https://x.com/PeopleMatters2
- failed link is: https://www.linkedin.com/company/people-matters-asiapacific/
-Successfully navigated to: https://www.linkedin.com/company/people-matters-asiapacific/
- failed link is: https://www.youtube.com/channel/UCDH4bXLnQ5_-HasjJsP2Dew
-Successfully navigated to: https://www.youtube.com/channel/UCDH4bXLnQ5_-HasjJsP2Dew
- failed link is: https://www.whatsapp.com/channel/0029VaZHMv7L7UVZsBEtjM1C
-Successfully navigated to: https://www.whatsapp.com/channel/0029VaZHMv7L7UVZsBEtjM1C
- failed link is: https://news.google.com/publications/CAAqNQgKIi9DQklTSFFnTWFoa0tGM0JsYjNCc1pXMWhkSFJsY25ObmJHOWlZV3d1WTI5dEtBQVAB?ceid=IN:en&oc=3
-Successfully navigated to: https://news.google.com/publications/CAAqNQgKIi9DQklTSFFnTWFoa0tGM0JsYjNCc1pXMWhkSFJsY25ObmJHOWlZV3d1WTI5dEtBQVAB?ceid=IN:en&oc=3&hl=en-IN&gl=IN
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_10 : Validate Footer Menu Links Return 200 Status Code" classname="HomePage.spec.js" time="37.388">
-<system-out>
-<![CDATA[
-🔍 Total Footer Links Found: 21
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ME-Chrome\video.webm]]
 
-📌 URL Collected: https://sea.peoplemattersglobal.com/about-us
-📌 URL Collected: https://sea.peoplemattersglobal.com/advertise-with-us
-📌 URL Collected: https://sea.peoplemattersglobal.com/become-sponsor
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/strategy/economy-policy
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/strategy/business
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/strategy/strategic-hr
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/strategy/funding-investment
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/strategy/sustainability-and-esg
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/talent-acquisition/appointments
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/talent-acquisition/employee-value-proposition
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/talent-acquisition/recruiting-and-onboarding
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/rewards-and-performance/compensation-benefits
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/rewards-and-performance/wellbeing
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/rewards-and-performance/performance-management
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/culture/employee-engagement
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/culture/employee-relations
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/culture/organisational-culture
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/culture/diversity-equity-inclusion
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/technology-outsourcing/ai-and-emerging-tech
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/technology-outsourcing/hr-technology
-📌 URL Collected: https://sea.peoplemattersglobal.com/category/technology-outsourcing/talent-analytics
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ME-Chrome\error-context.md]]
 
-🚀 Starting Status Check for 21 Footer URLs...
+[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-07f8c-Date-Title-and-Valid-Images-ME-Chrome\trace.zip]]
 
-✅ https://sea.peoplemattersglobal.com/about-us → 200 OK
-✅ https://sea.peoplemattersglobal.com/advertise-with-us → 200 OK
-✅ https://sea.peoplemattersglobal.com/become-sponsor → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/strategy/economy-policy → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/strategy/business → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/strategy/strategic-hr → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/strategy/funding-investment → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/strategy/sustainability-and-esg → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/talent-acquisition/appointments → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/talent-acquisition/employee-value-proposition → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/talent-acquisition/recruiting-and-onboarding → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/rewards-and-performance/compensation-benefits → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/rewards-and-performance/wellbeing → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/rewards-and-performance/performance-management → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/culture/employee-engagement → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/culture/employee-relations → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/culture/organisational-culture → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/culture/diversity-equity-inclusion → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/technology-outsourcing/ai-and-emerging-tech → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/technology-outsourcing/hr-technology → 200 OK
-✅ https://sea.peoplemattersglobal.com/category/technology-outsourcing/talent-analytics → 200 OK
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_11 : Validate &quot;View All&quot; Button Navigates to Business Outreach Page (Status 200)" classname="HomePage.spec.js" time="28.719">
-<system-out>
-<![CDATA[[33m200[39m status code for https://sea.peoplemattersglobal.com/brand-reachout
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_12 : Verify Article Page Loads Successfully with HTTP 200." classname="HomePage.spec.js" time="34.532">
-<system-out>
-<![CDATA[Opening article: Work culture faces an identity crisis as engagement drops and burnout persists in 2026
-Navigated URL: https://sea.peoplemattersglobal.com/news/employee-engagement/work-culture-faces-an-identity-crisis-as-engagement-drops-and-burnout-persists-in-2026-47934
-Status code: [33m200[39m for https://sea.peoplemattersglobal.com/news/employee-engagement/work-culture-faces-an-identity-crisis-as-engagement-drops-and-burnout-persists-in-2026-47934
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_13 : Verify Article Page Title is Displayed." classname="HomePage.spec.js" time="35.218">
-</testcase>
-<testcase name="Home Page › TC_14 : Verify Author Name is Visible and Clickable." classname="HomePage.spec.js" time="49.976">
-<system-out>
-<![CDATA[[33m200[39m status code for https://sea.peoplemattersglobal.com/author/anjum-khan
-[33m200[39m status code for https://sea.peoplemattersglobal.com/author/anjum-khan
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_15 : Verify Social Media Share Icons are Visible on Article Page." classname="HomePage.spec.js" time="34.167">
-</testcase>
-<testcase name="Home Page › TC_16 : Verify Topic Tags Render Properly on Article Page" classname="HomePage.spec.js" time="31.085">
-<system-out>
-<![CDATA[Topic tag 1: #Work Culture
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_17 : Verify Topic Tag Navigation Loads with Status 200" classname="HomePage.spec.js" time="41.834">
-<system-out>
-<![CDATA[Total Topic Tags Found: [33m1[39m
-Clicking on topic tag: #Work Culture
-[33m200[39m status code for https://sea.peoplemattersglobal.com/tag/work-culture
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_18 : Validate Redirect from /videos/index to /videos Works Correctly" classname="HomePage.spec.js" time="81.634">
-<failure message="HomePage.spec.js:333:3 TC_18 : Validate Redirect from /videos/index to /videos Works Correctly" type="FAILURE">
-<![CDATA[  [SEA-Chrome] › HomePage.spec.js:333:3 › Home Page › TC_18 : Validate Redirect from /videos/index to /videos Works Correctly 
+📌 Selecting Year → 2025
+✔ 3 events found for 2025
+✔ Card 1 validated for year 2025
+✔ Card 2 validated for year 2025
+✔ Card 3 validated for year 2025
 
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
+📌 Selecting Year → 2024
+✔ 2 events found for 2024
+✔ Card 1 validated for year 2024
+✔ Card 2 validated for year 2024
 
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
-
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry1\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry1\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry1\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry1\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry1\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
-
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry2\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry2\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry2\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry2\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry2\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry1\trace.zip]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-SEA-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_19 : Validate Our Product links open correctly" classname="HomePage.spec.js" time="38.005">
-<system-out>
-<![CDATA[
-🔍 Total Our Product Links Found: 2
-
-
-➡ Checking Link 1: https://shrparesearch.peoplemattersglobal.com/
-↪ SAME TAB → https://sea.peoplemattersglobal.com/
-✅ Link opened successfully in same tab: https://sea.peoplemattersglobal.com/
-
-➡ Checking Link 2: https://www.youtube.com/playlist?list=PLj-piXayi-sz3-upVRsvJpdWyP8emUyrA
-↪ SAME TAB → https://sea.peoplemattersglobal.com/
-✅ Link opened successfully in same tab: https://sea.peoplemattersglobal.com/
-
-🎉 All product links validated successfully!
-
-total links checked: [33m2[39m
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_20 : Validate in NPS rating images are not broken }) =&gt; {" classname="HomePage.spec.js" time="33.965">
-<system-out>
-<![CDATA[Total NPS Rating Images Found: 5
-Checking image 1: https://assets.peoplematters.in/images/bd85de29-c3da-44ac-9158-76125db80141.jpg
-Image 1 is valid with status: 200
-Checking image 2: https://assets.peoplematters.in/images/c380b69c-3cdf-47e7-a686-fd6dff53adde.jpg
-Image 2 is valid with status: 200
-Checking image 3: https://assets.peoplematters.in/images/2d8c48ce-8815-4cd1-b8aa-540a6772b4dd.jpg
-Image 3 is valid with status: 200
-Checking image 4: https://assets.peoplematters.in/images/38698357-dc99-404c-a376-451db6831dc2.jpg
-Image 4 is valid with status: 200
-Checking image 5: https://assets.peoplematters.in/images/04f3954c-94c9-4f0b-93a5-90d2d47e4476.jpg
-Image 5 is valid with status: 200
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_21 : Validate author page loads with satus code 200" classname="HomePage.spec.js" time="33.326">
-<system-out>
-<![CDATA[[33m200[39m status code for https://sea.peoplemattersglobal.com/author/samriddhi-srivastava
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_22 : Validate author page author name and image is displayed correctly" classname="HomePage.spec.js" time="32.718">
-<system-out>
-<![CDATA[Author Name: Samriddhi Srivastava.
-Author image src: https://assets.peoplematters.in/images/users/profiles/user-4667-863440fa-5a18-4da5-b6fc-537b72be4f79.png
-Author image is valid with status: 200
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_23 : Validate article is displayed in contribution section in author page" classname="HomePage.spec.js" time="31.705">
-</testcase>
-</testsuite>
-<testsuite name="Podcast.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="SEA-Chrome" tests="8" failures="0" skipped="0" time="463.272" errors="0">
-<testcase name="Podcast Page › TC_01: Verify Podcast Page Loads Successfully" classname="Podcast.spec.js" time="29.331">
-</testcase>
-<testcase name="Podcast Page › TC_02: Verify Podcast Intro Text and Image Are Visible" classname="Podcast.spec.js" time="29.615">
-<system-out>
-<![CDATA['Podcast Intro Text:',[object Promise]
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_03: Verify Season Blocks Are Visible and Season Navigation Works" classname="Podcast.spec.js" time="48.907">
-<system-out>
-<![CDATA[Podcast Page URL is: https://sea.peoplemattersglobal.com/podcast/season-4-the-chro-worldview
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_04: Verify Episode Card Details Are Displayed for All Seasons" classname="Podcast.spec.js" time="161.933">
-</testcase>
-<testcase name="Podcast Page › TC_05: Validate each GO TO EPISODE button navigation from each card For All Seasons" classname="Podcast.spec.js" time="63.685">
-</testcase>
-<testcase name="Podcast Page › TC_06: Verify Podcast Detail Page Displays Correct Title and Image" classname="Podcast.spec.js" time="40.334">
-<system-out>
-<![CDATA[Card Title:   EP 2: A Commitment To Build Careers
-Detail Page: EP 2: A Commitment To Build Careers
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_07: Verify Podcast Spotify player is visible on podcast detail page" classname="Podcast.spec.js" time="39.805">
-</testcase>
-<testcase name="Podcast Page › TC_08 : Validate social media share icons are visible on podcast  page." classname="Podcast.spec.js" time="49.662">
-</testcase>
-</testsuite>
-<testsuite name="Research.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="SEA-Chrome" tests="9" failures="0" skipped="0" time="598.247" errors="0">
-<testcase name="Research Page › TC_01: Verify Research Page Loads Successfully" classname="Research.spec.js" time="34.539">
-</testcase>
-<testcase name="Research Page › TC_02: Verify All Section Labels Are Visible on Research Page" classname="Research.spec.js" time="33.523">
-<system-out>
-<![CDATA[Total section labels found: 4
-Section Label 1: PEOPLE MATTERS RESEARCH
-Section Label 2: POPULAR PEOPLE MATTERS RESEARCH RESOURCES
-Section Label 3: CO-BRANDED RESEARCH
-Section Label 4: POPULAR CO-BRANDED RESEARCH
-]]>
-</system-out>
-</testcase>
-<testcase name="Research Page › TC_03: Verify All Research Articles Navigate Correctly to Detail Pages" classname="Research.spec.js" time="177.258">
-</testcase>
-<testcase name="Research Page › TC_04: Verify Article Headline and Cover Image Are Visible on Research Detail Page" classname="Research.spec.js" time="39.656">
-</testcase>
-<testcase name="Research Page › TC_05: Verify Author Name and Author Image Are Visible on Research Detail Page " classname="Research.spec.js" time="43.558">
-</testcase>
-<testcase name="Research Page › TC_06: Verify Publish Date Is Visible on Research Detail Page" classname="Research.spec.js" time="45.154">
-</testcase>
-<testcase name="Research Page › TC_08: Verify WhatsApp “Join Us” Button Opens WhatsApp Page" classname="Research.spec.js" time="46.188">
-</testcase>
-<testcase name="Research Page › TC_09: Verify “Follow Us on Google News” Button Opens Correct Page" classname="Research.spec.js" time="53.703">
-</testcase>
-<testcase name="Research Page › TC_11: Verify Topics Section Tags Navigate to Correct Topic Pages" classname="Research.spec.js" time="124.668">
-<system-out>
-<![CDATA[Total topic tags found: 4
-Navigating to topic tag: #PM Research
-Comparing Tag: "PM Research" with Title: "PM Research"
-Navigating to topic tag: #PM Research Report
-Comparing Tag: "PM Research Report" with Title: "PM Research Report"
-Navigating to topic tag: #SHRPA Research
-Comparing Tag: "SHRPA Research" with Title: "SHRPA Research"
-Navigating to topic tag: #Post Research
-Comparing Tag: "Post Research" with Title: "Post Research"
-]]>
-</system-out>
-</testcase>
-</testsuite>
-<testsuite name="Video.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="SEA-Chrome" tests="5" failures="0" skipped="0" time="175.807" errors="0">
-<testcase name="Video Page › TC_01 : Validate Video Page Loads Successfully" classname="Video.spec.js" time="38.796">
-</testcase>
-<testcase name="Video Page › TC_02 : Validate video page title and description is displayed " classname="Video.spec.js" time="31.725">
-</testcase>
-<testcase name="Video Page › TC_03 : Validate All Video Articles Show Play Icon on Thumbnails " classname="Video.spec.js" time="25.279">
-<system-out>
-<![CDATA[Play icon count is: 63
-]]>
-</system-out>
-</testcase>
-<testcase name="Video Page › TC_04 : Validate Footer Section Is Displayed on Video Page" classname="Video.spec.js" time="23.337">
-</testcase>
-<testcase name="Video Page › TC_05 : Validate Video Detail Page Loads with Title and Video Player Visible" classname="Video.spec.js" time="56.67">
-<system-out>
-<![CDATA[Video Detail Title: The new CHRO Effectiveness Model: Redefining the future of HR leadership in SEA
-]]>
-</system-out>
-</testcase>
-</testsuite>
-<testsuite name="Events.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="ANZ-Chrome" tests="4" failures="3" skipped="0" time="1563.085" errors="0">
-<testcase name="Event Page › TC_01: Verify Events Page Loads Successfully" classname="Events.spec.js" time="35.843">
-</testcase>
-<testcase name="Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Image" classname="Events.spec.js" time="480.854">
-<failure message="Events.spec.js:94:5 TC_02: Verify Each Event Card Contains Date, Title, and Image" type="FAILURE">
-<![CDATA[  [ANZ-Chrome] › Events.spec.js:94:5 › Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Image 
-
-    TimeoutError: page.waitForSelector: Timeout 120000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col lg:flex-row gap-4\']') to be visible
-
-
-      102 |
-      103 |     // Wait until first event card appears (most reliable)
-    > 104 |     await page.waitForSelector("[class='flex flex-col lg:flex-row gap-4']", { timeout: 120000 });
-          |                ^
-      105 |
-      106 |     // Verify URL
-      107 |     await expect(page).toHaveURL(/events/);
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:104:16
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-
-    TimeoutError: page.waitForSelector: Timeout 120000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col lg:flex-row gap-4\']') to be visible
-
-
-      102 |
-      103 |     // Wait until first event card appears (most reliable)
-    > 104 |     await page.waitForSelector("[class='flex flex-col lg:flex-row gap-4']", { timeout: 120000 });
-          |                ^
-      105 |
-      106 |     // Verify URL
-      107 |     await expect(page).toHaveURL(/events/);
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:104:16
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry1\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry1\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry1\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry1\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry1\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
-
-    TimeoutError: page.waitForSelector: Timeout 120000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col lg:flex-row gap-4\']') to be visible
-
-
-      102 |
-      103 |     // Wait until first event card appears (most reliable)
-    > 104 |     await page.waitForSelector("[class='flex flex-col lg:flex-row gap-4']", { timeout: 120000 });
-          |                ^
-      105 |
-      106 |     // Verify URL
-      107 |     await expect(page).toHaveURL(/events/);
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:104:16
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry2\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry2\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry2\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry2\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry2\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry1\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ANZ-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Event Page › TC_03 :TC_03: Validate Event Card Navigation to Detail Page" classname="Events.spec.js" time="520.269">
-<failure message="Events.spec.js:169:5 TC_03 :TC_03: Validate Event Card Navigation to Detail Page" type="FAILURE">
-<![CDATA[  [ANZ-Chrome] › Events.spec.js:169:5 › Event Page › TC_03 :TC_03: Validate Event Card Navigation to Detail Page 
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      175 |         await expect(page).toHaveURL(/events/);
-      176 |
-    > 177 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      178 |         await page.waitForTimeout(6000);
-      179 |         await page.locator("[class='items-center justify-center transition-all text-base rounded-md font-medium bg-inkBlack text-white whitespace-nowrap h-fit py-3 px-6 hidden md:block']").isVisible();
-      180 |     });
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:177:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      175 |         await expect(page).toHaveURL(/events/);
-      176 |
-    > 177 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      178 |         await page.waitForTimeout(6000);
-      179 |         await page.locator("[class='items-center justify-center transition-all text-base rounded-md font-medium bg-inkBlack text-white whitespace-nowrap h-fit py-3 px-6 hidden md:block']").isVisible();
-      180 |     });
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:177:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry1\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry1\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry1\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry1\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry1\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      175 |         await expect(page).toHaveURL(/events/);
-      176 |
-    > 177 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      178 |         await page.waitForTimeout(6000);
-      179 |         await page.locator("[class='items-center justify-center transition-all text-base rounded-md font-medium bg-inkBlack text-white whitespace-nowrap h-fit py-3 px-6 hidden md:block']").isVisible();
-      180 |     });
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:177:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry2\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry2\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry2\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry2\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry2\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry1\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ANZ-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Event Page › TC_04: Verify Event Detail Page Displays Correct Title and Image" classname="Events.spec.js" time="526.119">
-<failure message="Events.spec.js:182:5 TC_04: Verify Event Detail Page Displays Correct Title and Image" type="FAILURE">
-<![CDATA[  [ANZ-Chrome] › Events.spec.js:182:5 › Event Page › TC_04: Verify Event Detail Page Displays Correct Title and Image 
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      189 |
-      190 |
-    > 191 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      192 |         await page.waitForTimeout(6000);
-      193 |
-      194 |         await expect(page.locator("[class='text-4xl font-bold text-gray-900']")).toBeVisible();
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:191:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      189 |
-      190 |
-    > 191 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      192 |         await page.waitForTimeout(6000);
-      193 |
-      194 |         await expect(page.locator("[class='text-4xl font-bold text-gray-900']")).toBeVisible();
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:191:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry1\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry1\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry1\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry1\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry1\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      189 |
-      190 |
-    > 191 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      192 |         await page.waitForTimeout(6000);
-      193 |
-      194 |         await expect(page.locator("[class='text-4xl font-bold text-gray-900']")).toBeVisible();
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:191:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry2\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry2\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry2\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry2\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry2\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry1\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ANZ-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-</testsuite>
-<testsuite name="HomePage.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="ANZ-Chrome" tests="22" failures="2" skipped="1" time="1015.839" errors="0">
-<testcase name="Home Page › TC_01 : Verify Home Page Title is Displayed" classname="HomePage.spec.js" time="35.613">
-</testcase>
-<testcase name="Home Page › TC-02 : Verify Logo is visible &amp; clickable" classname="HomePage.spec.js" time="40.951">
-<system-out>
-<![CDATA[Current URL: https://anz.peoplemattersglobal.com/category/strategy
-Logo clicked successfully, navigated back to Home Page: https://anz.peoplemattersglobal.com
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_03 : Verify Home Page Returns 200 Status Code" classname="HomePage.spec.js" time="22.687">
-</testcase>
-<testcase name="Home Page › TC_04 : Verify AMP Version Exists for Article Page" classname="HomePage.spec.js" time="32.189">
-</testcase>
-<testcase name="Home Page › TC_05 : Verify robots.txt file is Accessible &amp; Configured Properly" classname="HomePage.spec.js" time="25.176">
-</testcase>
-<testcase name="Home Page › TC_06 : Verify sitemap.xml is Accessible and Contains Valid XML Data" classname="HomePage.spec.js" time="25.222">
-</testcase>
-<testcase name="Home Page › TC_08 : Verify All Category Pages Return HTTP Status 200" classname="HomePage.spec.js" time="25.198">
-<system-out>
-<![CDATA[
-🔍 Checking [33m10[39m category URLs...
-
-✅ https://anz.peoplemattersglobal.com/category/strategy → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/talent-acquisition → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/rewards-and-performance → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/culture → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/technology → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/learning-and-development → 200 OK
-✅ https://anz.peoplemattersglobal.com/events → 200 OK
-✅ https://anz.peoplemattersglobal.com/podcast → 200 OK
-✅ https://anz.peoplemattersglobal.com/research → 200 OK
-✅ https://anz.peoplemattersglobal.com/videos → 200 OK
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_09 : Validate Social Media Footer Links are Working" classname="HomePage.spec.js" time="130.295">
-<system-out>
-<![CDATA[ failed link is: https://www.facebook.com/PeopleMattersAPAC
-Successfully navigated to: https://www.facebook.com/PeopleMattersAPAC
- failed link is: https://www.instagram.com/peoplematters/
-Successfully navigated to: https://www.instagram.com/peoplematters/
- failed link is: https://x.com/PeopleMatters2
-Successfully navigated to: https://x.com/PeopleMatters2
- failed link is: https://www.linkedin.com/company/people-matters-asiapacific/
-Successfully navigated to: https://www.linkedin.com/company/people-matters-asiapacific/
- failed link is: https://www.youtube.com/channel/UCDH4bXLnQ5_-HasjJsP2Dew
-Successfully navigated to: https://www.youtube.com/channel/UCDH4bXLnQ5_-HasjJsP2Dew
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_10 : Validate Footer Menu Links Return 200 Status Code" classname="HomePage.spec.js" time="30.819">
-<system-out>
-<![CDATA[
-🔍 Total Footer Links Found: 21
-
-📌 URL Collected: https://anz.peoplemattersglobal.com/about-us
-📌 URL Collected: https://anz.peoplemattersglobal.com/advertise-with-us
-📌 URL Collected: https://anz.peoplemattersglobal.com/become-sponsor
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/strategy/economy-policy
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/strategy/business
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/strategy/strategic-hr
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/strategy/funding-investment
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/strategy/sustainability-and-esg
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/talent-acquisition/appointments
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/talent-acquisition/employee-value-proposition
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/talent-acquisition/recruiting-and-onboarding
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/rewards-and-performance/compensation-benefits
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/rewards-and-performance/wellbeing
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/rewards-and-performance/performance-management
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/culture/employee-engagement
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/culture/employee-relations
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/culture/organisational-culture
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/culture/diversity-equity-inclusion
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/technology-outsourcing/ai-and-emerging-tech
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/technology-outsourcing/hr-technology
-📌 URL Collected: https://anz.peoplemattersglobal.com/category/technology-outsourcing/talent-analytics
-
-🚀 Starting Status Check for 21 Footer URLs...
-
-✅ https://anz.peoplemattersglobal.com/about-us → 200 OK
-✅ https://anz.peoplemattersglobal.com/advertise-with-us → 200 OK
-✅ https://anz.peoplemattersglobal.com/become-sponsor → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/strategy/economy-policy → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/strategy/business → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/strategy/strategic-hr → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/strategy/funding-investment → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/strategy/sustainability-and-esg → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/talent-acquisition/appointments → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/talent-acquisition/employee-value-proposition → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/talent-acquisition/recruiting-and-onboarding → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/rewards-and-performance/compensation-benefits → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/rewards-and-performance/wellbeing → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/rewards-and-performance/performance-management → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/culture/employee-engagement → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/culture/employee-relations → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/culture/organisational-culture → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/culture/diversity-equity-inclusion → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/technology-outsourcing/ai-and-emerging-tech → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/technology-outsourcing/hr-technology → 200 OK
-✅ https://anz.peoplemattersglobal.com/category/technology-outsourcing/talent-analytics → 200 OK
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_11 : Validate &quot;View All&quot; Button Navigates to Business Outreach Page (Status 200)" classname="HomePage.spec.js" time="23.89">
-<properties>
-<property name="skip" value="Run only on IND-Chrome and SEA-Chrome">
-</property>
-</properties>
-<skipped>
-</skipped>
-</testcase>
-<testcase name="Home Page › TC_12 : Verify Article Page Loads Successfully with HTTP 200." classname="HomePage.spec.js" time="32.613">
-<system-out>
-<![CDATA[Opening article: Excessive digital surveillance at work linked to stress and lower performance
-Navigated URL: https://anz.peoplemattersglobal.com/news/organisational-culture/excessive-digital-surveillance-at-work-linked-to-stress-and-lower-performance-47917
-Status code: [33m200[39m for https://anz.peoplemattersglobal.com/news/organisational-culture/excessive-digital-surveillance-at-work-linked-to-stress-and-lower-performance-47917
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_13 : Verify Article Page Title is Displayed." classname="HomePage.spec.js" time="33.01">
-</testcase>
-<testcase name="Home Page › TC_14 : Verify Author Name is Visible and Clickable." classname="HomePage.spec.js" time="47.932">
-<system-out>
-<![CDATA[[33m200[39m status code for https://anz.peoplemattersglobal.com/author/samriddhi-srivastava
-[33m200[39m status code for https://anz.peoplemattersglobal.com/author/samriddhi-srivastava
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_15 : Verify Social Media Share Icons are Visible on Article Page." classname="HomePage.spec.js" time="33.075">
-</testcase>
-<testcase name="Home Page › TC_16 : Verify Topic Tags Render Properly on Article Page" classname="HomePage.spec.js" time="27.643">
-<system-out>
-<![CDATA[Topic tag 1: #PerformanceManagement
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_17 : Verify Topic Tag Navigation Loads with Status 200" classname="HomePage.spec.js" time="38.19">
-<system-out>
-<![CDATA[Total Topic Tags Found: [33m1[39m
-Clicking on topic tag: #PerformanceManagement
-[33m200[39m status code for https://anz.peoplemattersglobal.com/tag/performancemanagement
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_18 : Validate Redirect from /videos/index to /videos Works Correctly" classname="HomePage.spec.js" time="113.583">
-<failure message="HomePage.spec.js:333:3 TC_18 : Validate Redirect from /videos/index to /videos Works Correctly" type="FAILURE">
-<![CDATA[  [ANZ-Chrome] › HomePage.spec.js:333:3 › Home Page › TC_18 : Validate Redirect from /videos/index to /videos Works Correctly 
-
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
-
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
-
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry1\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry1\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry1\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry1\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry1\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
-
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry2\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry2\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry2\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry2\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry2\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry1\trace.zip]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ANZ-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_19 : Validate Our Product links open correctly" classname="HomePage.spec.js" time="48.358">
-<system-out>
-<![CDATA[
-🔍 Total Our Product Links Found: 2
-
-
-➡ Checking Link 1: https://shrparesearch.peoplemattersglobal.com/
-↪ SAME TAB → https://anz.peoplemattersglobal.com/
-✅ Link opened successfully in same tab: https://anz.peoplemattersglobal.com/
-
-➡ Checking Link 2: https://www.youtube.com/playlist?list=PLj-piXayi-sz3-upVRsvJpdWyP8emUyrA
-↪ SAME TAB → https://anz.peoplemattersglobal.com/
-✅ Link opened successfully in same tab: https://anz.peoplemattersglobal.com/
-
-🎉 All product links validated successfully!
-
-total links checked: [33m2[39m
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_20 : Validate in NPS rating images are not broken }) =&gt; {" classname="HomePage.spec.js" time="40.923">
-<system-out>
-<![CDATA[Total NPS Rating Images Found: 5
-Checking image 1: https://assets.peoplematters.in/images/bd85de29-c3da-44ac-9158-76125db80141.jpg
-Image 1 is valid with status: 200
-Checking image 2: https://assets.peoplematters.in/images/c380b69c-3cdf-47e7-a686-fd6dff53adde.jpg
-Image 2 is valid with status: 200
-Checking image 3: https://assets.peoplematters.in/images/2d8c48ce-8815-4cd1-b8aa-540a6772b4dd.jpg
-Image 3 is valid with status: 200
-Checking image 4: https://assets.peoplematters.in/images/38698357-dc99-404c-a376-451db6831dc2.jpg
-Image 4 is valid with status: 200
-Checking image 5: https://assets.peoplematters.in/images/04f3954c-94c9-4f0b-93a5-90d2d47e4476.jpg
-Image 5 is valid with status: 200
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_21 : Validate author page loads with satus code 200" classname="HomePage.spec.js" time="32.64">
-<system-out>
-<![CDATA[[33m200[39m status code for https://anz.peoplemattersglobal.com/author/anjum-khan
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_22 : Validate author page author name and image is displayed correctly" classname="HomePage.spec.js" time="143.279">
-<failure message="HomePage.spec.js:456:3 TC_22 : Validate author page author name and image is displayed correctly" type="FAILURE">
-<![CDATA[  [ANZ-Chrome] › HomePage.spec.js:456:3 › Home Page › TC_22 : Validate author page author name and image is displayed correctly 
-
-    Error: expect(locator).toBeVisible() failed
-
-    Locator: getByRole('img', { name: 'Samriddhi Srivastava' })
-    Expected: visible
-    Timeout: 5000ms
-    Error: element(s) not found
-
-    Call log:
-      - Expect "toBeVisible" with timeout 5000ms
-      - waiting for getByRole('img', { name: 'Samriddhi Srivastava' })
-
-
-      466 |     //author image is not broken 
-      467 |    const  authorImage = page.getByRole('img', { name: 'Samriddhi Srivastava' });
-    > 468 |     await expect(authorImage).toBeVisible();
-          |                               ^
-      469 |     const imgSrc = await authorImage.getAttribute('src');
-      470 |     console.log(`Author image src: ${imgSrc}`);
-      471 |     const response = await page.request.get(imgSrc);
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:468:31
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Error: expect(locator).toBeVisible() failed
-
-    Locator: getByRole('img', { name: 'Samriddhi Srivastava' })
-    Expected: visible
-    Timeout: 5000ms
-    Error: element(s) not found
-
-    Call log:
-      - Expect "toBeVisible" with timeout 5000ms
-      - waiting for getByRole('img', { name: 'Samriddhi Srivastava' })
-
-
-      466 |     //author image is not broken 
-      467 |    const  authorImage = page.getByRole('img', { name: 'Samriddhi Srivastava' });
-    > 468 |     await expect(authorImage).toBeVisible();
-          |                               ^
-      469 |     const imgSrc = await authorImage.getAttribute('src');
-      470 |     console.log(`Author image src: ${imgSrc}`);
-      471 |     const response = await page.request.get(imgSrc);
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:468:31
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry1\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry1\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry1\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry1\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry1\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Error: expect(locator).toBeVisible() failed
-
-    Locator: getByRole('img', { name: 'Samriddhi Srivastava' })
-    Expected: visible
-    Timeout: 5000ms
-    Error: element(s) not found
-
-    Call log:
-      - Expect "toBeVisible" with timeout 5000ms
-      - waiting for getByRole('img', { name: 'Samriddhi Srivastava' })
-
-
-      466 |     //author image is not broken 
-      467 |    const  authorImage = page.getByRole('img', { name: 'Samriddhi Srivastava' });
-    > 468 |     await expect(authorImage).toBeVisible();
-          |                               ^
-      469 |     const imgSrc = await authorImage.getAttribute('src');
-      470 |     console.log(`Author image src: ${imgSrc}`);
-      471 |     const response = await page.request.get(imgSrc);
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:468:31
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry2\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry2\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry2\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry2\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry2\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[Author Name: Anjum Khan.
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome\trace.zip]]
-Author Name: Anjum Khan.
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry1\trace.zip]]
-Author Name: Anjum Khan.
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-22-V-268e5-mage-is-displayed-correctly-ANZ-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_23 : Validate article is displayed in contribution section in author page" classname="HomePage.spec.js" time="32.553">
-</testcase>
-</testsuite>
-<testsuite name="Podcast.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="ANZ-Chrome" tests="8" failures="0" skipped="0" time="477.038" errors="0">
-<testcase name="Podcast Page › TC_01: Verify Podcast Page Loads Successfully" classname="Podcast.spec.js" time="29.281">
-</testcase>
-<testcase name="Podcast Page › TC_02: Verify Podcast Intro Text and Image Are Visible" classname="Podcast.spec.js" time="30.487">
-<system-out>
-<![CDATA['Podcast Intro Text:',[object Promise]
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_03: Verify Season Blocks Are Visible and Season Navigation Works" classname="Podcast.spec.js" time="51.608">
-<system-out>
-<![CDATA[Podcast Page URL is: https://anz.peoplemattersglobal.com/podcast/season-4-the-chro-worldview
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_04: Verify Episode Card Details Are Displayed for All Seasons" classname="Podcast.spec.js" time="164.027">
-</testcase>
-<testcase name="Podcast Page › TC_05: Validate each GO TO EPISODE button navigation from each card For All Seasons" classname="Podcast.spec.js" time="69.093">
-</testcase>
-<testcase name="Podcast Page › TC_06: Verify Podcast Detail Page Displays Correct Title and Image" classname="Podcast.spec.js" time="42.189">
-<system-out>
-<![CDATA[Card Title:   EP 2: A Commitment To Build Careers
-Detail Page: EP 2: A Commitment To Build Careers
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_07: Verify Podcast Spotify player is visible on podcast detail page" classname="Podcast.spec.js" time="40.258">
-</testcase>
-<testcase name="Podcast Page › TC_08 : Validate social media share icons are visible on podcast  page." classname="Podcast.spec.js" time="50.095">
-</testcase>
-</testsuite>
-<testsuite name="Research.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="ANZ-Chrome" tests="9" failures="0" skipped="0" time="481.526" errors="0">
-<testcase name="Research Page › TC_01: Verify Research Page Loads Successfully" classname="Research.spec.js" time="37.925">
-</testcase>
-<testcase name="Research Page › TC_02: Verify All Section Labels Are Visible on Research Page" classname="Research.spec.js" time="33.169">
-<system-out>
-<![CDATA[Total section labels found: 3
-Section Label 1: PEOPLE MATTERS RESEARCH
-Section Label 2: POPULAR PEOPLE MATTERS RESEARCH RESOURCES
-Section Label 3: CO-BRANDED RESEARCH
-]]>
-</system-out>
-</testcase>
-<testcase name="Research Page › TC_03: Verify All Research Articles Navigate Correctly to Detail Pages" classname="Research.spec.js" time="80.839">
-</testcase>
-<testcase name="Research Page › TC_04: Verify Article Headline and Cover Image Are Visible on Research Detail Page" classname="Research.spec.js" time="39.829">
-</testcase>
-<testcase name="Research Page › TC_05: Verify Author Name and Author Image Are Visible on Research Detail Page " classname="Research.spec.js" time="44.599">
-</testcase>
-<testcase name="Research Page › TC_06: Verify Publish Date Is Visible on Research Detail Page" classname="Research.spec.js" time="44.53">
-</testcase>
-<testcase name="Research Page › TC_08: Verify WhatsApp “Join Us” Button Opens WhatsApp Page" classname="Research.spec.js" time="46.181">
-</testcase>
-<testcase name="Research Page › TC_09: Verify “Follow Us on Google News” Button Opens Correct Page" classname="Research.spec.js" time="52.866">
-</testcase>
-<testcase name="Research Page › TC_11: Verify Topics Section Tags Navigate to Correct Topic Pages" classname="Research.spec.js" time="101.588">
-<system-out>
-<![CDATA[Total topic tags found: 3
-Navigating to topic tag: #Post Research
-Comparing Tag: "Post Research" with Title: "Post Research"
-Navigating to topic tag: #PM Research
-Comparing Tag: "PM Research" with Title: "PM Research"
-Navigating to topic tag: #PM Research Report
-Comparing Tag: "PM Research Report" with Title: "PM Research Report"
-]]>
-</system-out>
-</testcase>
-</testsuite>
-<testsuite name="Video.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="ANZ-Chrome" tests="5" failures="0" skipped="0" time="182.108" errors="0">
-<testcase name="Video Page › TC_01 : Validate Video Page Loads Successfully" classname="Video.spec.js" time="39.84">
-</testcase>
-<testcase name="Video Page › TC_02 : Validate video page title and description is displayed " classname="Video.spec.js" time="33.695">
-</testcase>
-<testcase name="Video Page › TC_03 : Validate All Video Articles Show Play Icon on Thumbnails " classname="Video.spec.js" time="25.461">
-<system-out>
-<![CDATA[Play icon count is: 63
-]]>
-</system-out>
-</testcase>
-<testcase name="Video Page › TC_04 : Validate Footer Section Is Displayed on Video Page" classname="Video.spec.js" time="24.875">
-</testcase>
-<testcase name="Video Page › TC_05 : Validate Video Detail Page Loads with Title and Video Player Visible" classname="Video.spec.js" time="58.237">
-<system-out>
-<![CDATA[Video Detail Title: How digital innovations in payroll can unleash business value
-]]>
-</system-out>
-</testcase>
-</testsuite>
-<testsuite name="Events.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="ME-Chrome" tests="4" failures="3" skipped="0" time="1557.364" errors="0">
-<testcase name="Event Page › TC_01: Verify Events Page Loads Successfully" classname="Events.spec.js" time="36.303">
-</testcase>
-<testcase name="Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Image" classname="Events.spec.js" time="476.917">
-<failure message="Events.spec.js:94:5 TC_02: Verify Each Event Card Contains Date, Title, and Image" type="FAILURE">
-<![CDATA[  [ME-Chrome] › Events.spec.js:94:5 › Event Page › TC_02: Verify Each Event Card Contains Date, Title, and Image 
-
-    TimeoutError: page.waitForSelector: Timeout 120000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col lg:flex-row gap-4\']') to be visible
-
-
-      102 |
-      103 |     // Wait until first event card appears (most reliable)
-    > 104 |     await page.waitForSelector("[class='flex flex-col lg:flex-row gap-4']", { timeout: 120000 });
-          |                ^
-      105 |
-      106 |     // Verify URL
-      107 |     await expect(page).toHaveURL(/events/);
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:104:16
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-
-    TimeoutError: page.waitForSelector: Timeout 120000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col lg:flex-row gap-4\']') to be visible
-
-
-      102 |
-      103 |     // Wait until first event card appears (most reliable)
-    > 104 |     await page.waitForSelector("[class='flex flex-col lg:flex-row gap-4']", { timeout: 120000 });
-          |                ^
-      105 |
-      106 |     // Verify URL
-      107 |     await expect(page).toHaveURL(/events/);
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:104:16
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry1\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry1\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry1\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry1\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry1\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
-
-    TimeoutError: page.waitForSelector: Timeout 120000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col lg:flex-row gap-4\']') to be visible
-
-
-      102 |
-      103 |     // Wait until first event card appears (most reliable)
-    > 104 |     await page.waitForSelector("[class='flex flex-col lg:flex-row gap-4']", { timeout: 120000 });
-          |                ^
-      105 |
-      106 |     // Verify URL
-      107 |     await expect(page).toHaveURL(/events/);
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:104:16
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry2\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry2\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry2\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry2\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry2\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry1\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-02-Ve-60400-ntains-Date-Title-and-Image-ME-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Event Page › TC_03 :TC_03: Validate Event Card Navigation to Detail Page" classname="Events.spec.js" time="523.64">
-<failure message="Events.spec.js:169:5 TC_03 :TC_03: Validate Event Card Navigation to Detail Page" type="FAILURE">
-<![CDATA[  [ME-Chrome] › Events.spec.js:169:5 › Event Page › TC_03 :TC_03: Validate Event Card Navigation to Detail Page 
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      175 |         await expect(page).toHaveURL(/events/);
-      176 |
-    > 177 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      178 |         await page.waitForTimeout(6000);
-      179 |         await page.locator("[class='items-center justify-center transition-all text-base rounded-md font-medium bg-inkBlack text-white whitespace-nowrap h-fit py-3 px-6 hidden md:block']").isVisible();
-      180 |     });
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:177:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      175 |         await expect(page).toHaveURL(/events/);
-      176 |
-    > 177 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      178 |         await page.waitForTimeout(6000);
-      179 |         await page.locator("[class='items-center justify-center transition-all text-base rounded-md font-medium bg-inkBlack text-white whitespace-nowrap h-fit py-3 px-6 hidden md:block']").isVisible();
-      180 |     });
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:177:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry1\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry1\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry1\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry1\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry1\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      175 |         await expect(page).toHaveURL(/events/);
-      176 |
-    > 177 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      178 |         await page.waitForTimeout(6000);
-      179 |         await page.locator("[class='items-center justify-center transition-all text-base rounded-md font-medium bg-inkBlack text-white whitespace-nowrap h-fit py-3 px-6 hidden md:block']").isVisible();
-      180 |     });
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:177:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry2\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry2\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry2\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry2\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry2\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry1\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-03-TC-f66f6-d-Navigation-to-Detail-Page-ME-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Event Page › TC_04: Verify Event Detail Page Displays Correct Title and Image" classname="Events.spec.js" time="520.504">
-<failure message="Events.spec.js:182:5 TC_04: Verify Event Detail Page Displays Correct Title and Image" type="FAILURE">
-<![CDATA[  [ME-Chrome] › Events.spec.js:182:5 › Event Page › TC_04: Verify Event Detail Page Displays Correct Title and Image 
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      189 |
-      190 |
-    > 191 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      192 |         await page.waitForTimeout(6000);
-      193 |
-      194 |         await expect(page.locator("[class='text-4xl font-bold text-gray-900']")).toBeVisible();
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:191:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      189 |
-      190 |
-    > 191 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      192 |         await page.waitForTimeout(6000);
-      193 |
-      194 |         await expect(page.locator("[class='text-4xl font-bold text-gray-900']")).toBeVisible();
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:191:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry1\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry1\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry1\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry1\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry1\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Test timeout of 150000ms exceeded.
-
-    Error: locator.click: Test timeout of 150000ms exceeded.
-    Call log:
-      - waiting for locator('[class=\'flex flex-col\']').first()
-
-
-      189 |
-      190 |
-    > 191 |         await page.locator("[class='flex flex-col']").first().click();
-          |                                                               ^
-      192 |         await page.waitForTimeout(6000);
-      193 |
-      194 |         await expect(page.locator("[class='text-4xl font-bold text-gray-900']")).toBeVisible();
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\Events.spec.js:191:63
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry2\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry2\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry2\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry2\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry2\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry1\trace.zip]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\Events-Event-Page-TC-04-Ve-dff9e-ays-Correct-Title-and-Image-ME-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-</testsuite>
-<testsuite name="HomePage.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="ME-Chrome" tests="22" failures="1" skipped="1" time="1042.683" errors="0">
-<testcase name="Home Page › TC_01 : Verify Home Page Title is Displayed" classname="HomePage.spec.js" time="33.249">
-</testcase>
-<testcase name="Home Page › TC-02 : Verify Logo is visible &amp; clickable" classname="HomePage.spec.js" time="39.503">
-<system-out>
-<![CDATA[Current URL: https://me.peoplemattersglobal.com/category/strategy
-Logo clicked successfully, navigated back to Home Page: https://me.peoplemattersglobal.com
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_03 : Verify Home Page Returns 200 Status Code" classname="HomePage.spec.js" time="24.978">
-</testcase>
-<testcase name="Home Page › TC_04 : Verify AMP Version Exists for Article Page" classname="HomePage.spec.js" time="33.276">
-</testcase>
-<testcase name="Home Page › TC_05 : Verify robots.txt file is Accessible &amp; Configured Properly" classname="HomePage.spec.js" time="25.751">
-</testcase>
-<testcase name="Home Page › TC_06 : Verify sitemap.xml is Accessible and Contains Valid XML Data" classname="HomePage.spec.js" time="24.867">
-</testcase>
-<testcase name="Home Page › TC_08 : Verify All Category Pages Return HTTP Status 200" classname="HomePage.spec.js" time="29.13">
-<system-out>
-<![CDATA[
-🔍 Checking [33m10[39m category URLs...
-
-✅ https://me.peoplemattersglobal.com/category/strategy → 200 OK
-✅ https://me.peoplemattersglobal.com/category/talent-acquisition → 200 OK
-✅ https://me.peoplemattersglobal.com/category/rewards-and-performance → 200 OK
-✅ https://me.peoplemattersglobal.com/category/culture → 200 OK
-✅ https://me.peoplemattersglobal.com/category/technology → 200 OK
-✅ https://me.peoplemattersglobal.com/category/learning-and-development → 200 OK
-✅ https://me.peoplemattersglobal.com/events → 200 OK
-✅ https://me.peoplemattersglobal.com/podcast → 200 OK
-✅ https://me.peoplemattersglobal.com/research → 200 OK
-✅ https://me.peoplemattersglobal.com/videos → 200 OK
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_09 : Validate Social Media Footer Links are Working" classname="HomePage.spec.js" time="128.484">
-<system-out>
-<![CDATA[ failed link is: https://www.facebook.com/PeopleMattersAPAC
-Successfully navigated to: https://www.facebook.com/PeopleMattersAPAC
- failed link is: https://www.instagram.com/peoplematters/
-Successfully navigated to: https://www.instagram.com/peoplematters/
- failed link is: https://x.com/PeopleMatters2
-Successfully navigated to: https://x.com/PeopleMatters2
- failed link is: https://www.linkedin.com/company/people-matters-asiapacific/
-Successfully navigated to: https://www.linkedin.com/company/people-matters-asiapacific/
- failed link is: https://www.youtube.com/channel/UCDH4bXLnQ5_-HasjJsP2Dew
-Successfully navigated to: https://www.youtube.com/channel/UCDH4bXLnQ5_-HasjJsP2Dew
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_10 : Validate Footer Menu Links Return 200 Status Code" classname="HomePage.spec.js" time="29.74">
-<system-out>
-<![CDATA[
-🔍 Total Footer Links Found: 21
-
-📌 URL Collected: https://me.peoplemattersglobal.com/about-us
-📌 URL Collected: https://me.peoplemattersglobal.com/advertise-with-us
-📌 URL Collected: https://me.peoplemattersglobal.com/become-sponsor
-📌 URL Collected: https://me.peoplemattersglobal.com/category/strategy/economy-policy
-📌 URL Collected: https://me.peoplemattersglobal.com/category/strategy/business
-📌 URL Collected: https://me.peoplemattersglobal.com/category/strategy/strategic-hr
-📌 URL Collected: https://me.peoplemattersglobal.com/category/strategy/funding-investment
-📌 URL Collected: https://me.peoplemattersglobal.com/category/strategy/sustainability-and-esg
-📌 URL Collected: https://me.peoplemattersglobal.com/category/talent-acquisition/appointments
-📌 URL Collected: https://me.peoplemattersglobal.com/category/talent-acquisition/employee-value-proposition
-📌 URL Collected: https://me.peoplemattersglobal.com/category/talent-acquisition/recruiting-and-onboarding
-📌 URL Collected: https://me.peoplemattersglobal.com/category/rewards-and-performance/compensation-benefits
-📌 URL Collected: https://me.peoplemattersglobal.com/category/rewards-and-performance/wellbeing
-📌 URL Collected: https://me.peoplemattersglobal.com/category/rewards-and-performance/performance-management
-📌 URL Collected: https://me.peoplemattersglobal.com/category/culture/employee-engagement
-📌 URL Collected: https://me.peoplemattersglobal.com/category/culture/employee-relations
-📌 URL Collected: https://me.peoplemattersglobal.com/category/culture/organisational-culture
-📌 URL Collected: https://me.peoplemattersglobal.com/category/culture/diversity-equity-inclusion
-📌 URL Collected: https://me.peoplemattersglobal.com/category/technology-outsourcing/ai-and-emerging-tech
-📌 URL Collected: https://me.peoplemattersglobal.com/category/technology-outsourcing/hr-technology
-📌 URL Collected: https://me.peoplemattersglobal.com/category/technology-outsourcing/talent-analytics
-
-🚀 Starting Status Check for 21 Footer URLs...
-
-✅ https://me.peoplemattersglobal.com/about-us → 200 OK
-✅ https://me.peoplemattersglobal.com/advertise-with-us → 200 OK
-✅ https://me.peoplemattersglobal.com/become-sponsor → 200 OK
-✅ https://me.peoplemattersglobal.com/category/strategy/economy-policy → 200 OK
-✅ https://me.peoplemattersglobal.com/category/strategy/business → 200 OK
-✅ https://me.peoplemattersglobal.com/category/strategy/strategic-hr → 200 OK
-✅ https://me.peoplemattersglobal.com/category/strategy/funding-investment → 200 OK
-✅ https://me.peoplemattersglobal.com/category/strategy/sustainability-and-esg → 200 OK
-✅ https://me.peoplemattersglobal.com/category/talent-acquisition/appointments → 200 OK
-✅ https://me.peoplemattersglobal.com/category/talent-acquisition/employee-value-proposition → 200 OK
-✅ https://me.peoplemattersglobal.com/category/talent-acquisition/recruiting-and-onboarding → 200 OK
-✅ https://me.peoplemattersglobal.com/category/rewards-and-performance/compensation-benefits → 200 OK
-✅ https://me.peoplemattersglobal.com/category/rewards-and-performance/wellbeing → 200 OK
-✅ https://me.peoplemattersglobal.com/category/rewards-and-performance/performance-management → 200 OK
-✅ https://me.peoplemattersglobal.com/category/culture/employee-engagement → 200 OK
-✅ https://me.peoplemattersglobal.com/category/culture/employee-relations → 200 OK
-✅ https://me.peoplemattersglobal.com/category/culture/organisational-culture → 200 OK
-✅ https://me.peoplemattersglobal.com/category/culture/diversity-equity-inclusion → 200 OK
-✅ https://me.peoplemattersglobal.com/category/technology-outsourcing/ai-and-emerging-tech → 200 OK
-✅ https://me.peoplemattersglobal.com/category/technology-outsourcing/hr-technology → 200 OK
-✅ https://me.peoplemattersglobal.com/category/technology-outsourcing/talent-analytics → 200 OK
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_11 : Validate &quot;View All&quot; Button Navigates to Business Outreach Page (Status 200)" classname="HomePage.spec.js" time="22.693">
-<properties>
-<property name="skip" value="Run only on IND-Chrome and SEA-Chrome">
-</property>
-</properties>
-<skipped>
-</skipped>
-</testcase>
-<testcase name="Home Page › TC_12 : Verify Article Page Loads Successfully with HTTP 200." classname="HomePage.spec.js" time="31.831">
-<system-out>
-<![CDATA[Opening article: Hyundai to deploy humanoid robots by 2028: Will factory workers lose ground?
-Navigated URL: https://me.peoplemattersglobal.com/news/ai-and-emerging-tech/hyundai-to-deploy-humanoid-robots-by-2028-will-human-workers-lose-ground-47944
-Status code: [33m200[39m for https://me.peoplemattersglobal.com/news/ai-and-emerging-tech/hyundai-to-deploy-humanoid-robots-by-2028-will-human-workers-lose-ground-47944
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_13 : Verify Article Page Title is Displayed." classname="HomePage.spec.js" time="32.373">
-</testcase>
-<testcase name="Home Page › TC_14 : Verify Author Name is Visible and Clickable." classname="HomePage.spec.js" time="50.011">
-<system-out>
-<![CDATA[[33m200[39m status code for https://me.peoplemattersglobal.com/author/anjum-khan
-[33m200[39m status code for https://me.peoplemattersglobal.com/author/anjum-khan
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_15 : Verify Social Media Share Icons are Visible on Article Page." classname="HomePage.spec.js" time="32.516">
-</testcase>
-<testcase name="Home Page › TC_16 : Verify Topic Tags Render Properly on Article Page" classname="HomePage.spec.js" time="27.485">
-<system-out>
-<![CDATA[Topic tag 1: #Artificial Intelligence
-Topic tag 2: #workforce management
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_17 : Verify Topic Tag Navigation Loads with Status 200" classname="HomePage.spec.js" time="224.385">
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-17-V-f71dc-ation-Loads-with-Status-200-ME-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-17-V-f71dc-ation-Loads-with-Status-200-ME-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-17-V-f71dc-ation-Loads-with-Status-200-ME-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-17-V-f71dc-ation-Loads-with-Status-200-ME-Chrome\trace.zip]]
-Total Topic Tags Found: [33m2[39m
-Clicking on topic tag: #Artificial Intelligence
-[33m200[39m status code for https://me.peoplemattersglobal.com/tag/artificialintelligence
-Clicking on topic tag: #workforce management
-[33m200[39m status code for https://me.peoplemattersglobal.com/tag/workforce-management
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_18 : Validate Redirect from /videos/index to /videos Works Correctly" classname="HomePage.spec.js" time="79.019">
-<failure message="HomePage.spec.js:333:3 TC_18 : Validate Redirect from /videos/index to /videos Works Correctly" type="FAILURE">
-<![CDATA[  [ME-Chrome] › HomePage.spec.js:333:3 › Home Page › TC_18 : Validate Redirect from /videos/index to /videos Works Correctly 
-
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
-
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
-
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry1\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry1\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry1\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry1\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry1\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
-
-    Error:  Redirect did NOT happen — Page did not redirect from /videos/index
-
-      341 |
-      342 |     if (!redirectedFrom) {
-    > 343 |       throw new Error(" Redirect did NOT happen — Page did not redirect from /videos/index");
-          |             ^
-      344 |     }
-      345 |
-      346 |     console.log("Redirect chain found ➜", redirectedFrom.url());
-        at D:\Playwright Automation\PeopleMattersAutomation\tests\HomePage.spec.js:343:13
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry2\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry2\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry2\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry2\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry2\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome\trace.zip]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry1\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry1\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry1\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry1\trace.zip]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry2\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry2\video.webm]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry2\error-context.md]]
-
-[[ATTACHMENT|test-results\HomePage-Home-Page-TC-18-V-f9e10-x-to-videos-Works-Correctly-ME-Chrome-retry2\trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_19 : Validate Our Product links open correctly" classname="HomePage.spec.js" time="36.511">
-<system-out>
-<![CDATA[
-🔍 Total Our Product Links Found: 2
-
-
-➡ Checking Link 1: https://shrparesearch.peoplemattersglobal.com/
-↪ SAME TAB → https://me.peoplemattersglobal.com/
-✅ Link opened successfully in same tab: https://me.peoplemattersglobal.com/
-
-➡ Checking Link 2: https://www.youtube.com/playlist?list=PLj-piXayi-sz3-upVRsvJpdWyP8emUyrA
-↪ SAME TAB → https://me.peoplemattersglobal.com/
-✅ Link opened successfully in same tab: https://me.peoplemattersglobal.com/
-
-🎉 All product links validated successfully!
-
-total links checked: [33m2[39m
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_20 : Validate in NPS rating images are not broken }) =&gt; {" classname="HomePage.spec.js" time="36.696">
-<system-out>
-<![CDATA[Total NPS Rating Images Found: 5
-Checking image 1: https://assets.peoplematters.in/images/bd85de29-c3da-44ac-9158-76125db80141.jpg
-Image 1 is valid with status: 200
-Checking image 2: https://assets.peoplematters.in/images/c380b69c-3cdf-47e7-a686-fd6dff53adde.jpg
-Image 2 is valid with status: 200
-Checking image 3: https://assets.peoplematters.in/images/2d8c48ce-8815-4cd1-b8aa-540a6772b4dd.jpg
-Image 3 is valid with status: 200
-Checking image 4: https://assets.peoplematters.in/images/38698357-dc99-404c-a376-451db6831dc2.jpg
-Image 4 is valid with status: 200
-Checking image 5: https://assets.peoplematters.in/images/04f3954c-94c9-4f0b-93a5-90d2d47e4476.jpg
-Image 5 is valid with status: 200
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_21 : Validate author page loads with satus code 200" classname="HomePage.spec.js" time="33.729">
-<system-out>
-<![CDATA[[33m200[39m status code for https://me.peoplemattersglobal.com/author/samriddhi-srivastava
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_22 : Validate author page author name and image is displayed correctly" classname="HomePage.spec.js" time="33.584">
-<system-out>
-<![CDATA[Author Name: Samriddhi Srivastava.
-Author image src: https://assets.peoplematters.in/images/users/profiles/user-4667-863440fa-5a18-4da5-b6fc-537b72be4f79.png
-Author image is valid with status: 200
-]]>
-</system-out>
-</testcase>
-<testcase name="Home Page › TC_23 : Validate article is displayed in contribution section in author page" classname="HomePage.spec.js" time="32.872">
-</testcase>
-</testsuite>
-<testsuite name="Podcast.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="ME-Chrome" tests="8" failures="0" skipped="0" time="463.603" errors="0">
-<testcase name="Podcast Page › TC_01: Verify Podcast Page Loads Successfully" classname="Podcast.spec.js" time="30.01">
-</testcase>
-<testcase name="Podcast Page › TC_02: Verify Podcast Intro Text and Image Are Visible" classname="Podcast.spec.js" time="29.928">
-<system-out>
-<![CDATA['Podcast Intro Text:',[object Promise]
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_03: Verify Season Blocks Are Visible and Season Navigation Works" classname="Podcast.spec.js" time="48.651">
-<system-out>
-<![CDATA[Podcast Page URL is: https://me.peoplemattersglobal.com/podcast/season-4-the-chro-worldview
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_04: Verify Episode Card Details Are Displayed for All Seasons" classname="Podcast.spec.js" time="162.396">
-</testcase>
-<testcase name="Podcast Page › TC_05: Validate each GO TO EPISODE button navigation from each card For All Seasons" classname="Podcast.spec.js" time="61.416">
-</testcase>
-<testcase name="Podcast Page › TC_06: Verify Podcast Detail Page Displays Correct Title and Image" classname="Podcast.spec.js" time="40.418">
-<system-out>
-<![CDATA[Card Title:   EP 2: A Commitment To Build Careers
-Detail Page: EP 2: A Commitment To Build Careers
-]]>
-</system-out>
-</testcase>
-<testcase name="Podcast Page › TC_07: Verify Podcast Spotify player is visible on podcast detail page" classname="Podcast.spec.js" time="39.97">
-</testcase>
-<testcase name="Podcast Page › TC_08 : Validate social media share icons are visible on podcast  page." classname="Podcast.spec.js" time="50.814">
-</testcase>
-</testsuite>
-<testsuite name="Research.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="ME-Chrome" tests="9" failures="0" skipped="0" time="476.704" errors="0">
-<testcase name="Research Page › TC_01: Verify Research Page Loads Successfully" classname="Research.spec.js" time="33.497">
-</testcase>
-<testcase name="Research Page › TC_02: Verify All Section Labels Are Visible on Research Page" classname="Research.spec.js" time="33.835">
-<system-out>
-<![CDATA[Total section labels found: 3
-Section Label 1: PEOPLE MATTERS RESEARCH
-Section Label 2: POPULAR PEOPLE MATTERS RESEARCH RESOURCES
-Section Label 3: CO-BRANDED RESEARCH
-]]>
-</system-out>
-</testcase>
-<testcase name="Research Page › TC_03: Verify All Research Articles Navigate Correctly to Detail Pages" classname="Research.spec.js" time="104.535">
-</testcase>
-<testcase name="Research Page › TC_04: Verify Article Headline and Cover Image Are Visible on Research Detail Page" classname="Research.spec.js" time="38.844">
-</testcase>
-<testcase name="Research Page › TC_05: Verify Author Name and Author Image Are Visible on Research Detail Page " classname="Research.spec.js" time="43.763">
-</testcase>
-<testcase name="Research Page › TC_06: Verify Publish Date Is Visible on Research Detail Page" classname="Research.spec.js" time="44.006">
-</testcase>
-<testcase name="Research Page › TC_08: Verify WhatsApp “Join Us” Button Opens WhatsApp Page" classname="Research.spec.js" time="45.263">
-</testcase>
-<testcase name="Research Page › TC_09: Verify “Follow Us on Google News” Button Opens Correct Page" classname="Research.spec.js" time="53.338">
-</testcase>
-<testcase name="Research Page › TC_11: Verify Topics Section Tags Navigate to Correct Topic Pages" classname="Research.spec.js" time="79.623">
-<system-out>
-<![CDATA[Total topic tags found: 2
-Navigating to topic tag: #PM Research
-Comparing Tag: "PM Research" with Title: "PM Research"
-Navigating to topic tag: #Post Research
-Comparing Tag: "Post Research" with Title: "Post Research"
-]]>
-</system-out>
-</testcase>
-</testsuite>
-<testsuite name="Video.spec.js" timestamp="2026-01-08T04:48:53.501Z" hostname="ME-Chrome" tests="5" failures="0" skipped="0" time="166.809" errors="0">
-<testcase name="Video Page › TC_01 : Validate Video Page Loads Successfully" classname="Video.spec.js" time="38.063">
-</testcase>
-<testcase name="Video Page › TC_02 : Validate video page title and description is displayed " classname="Video.spec.js" time="31.436">
-</testcase>
-<testcase name="Video Page › TC_03 : Validate All Video Articles Show Play Icon on Thumbnails " classname="Video.spec.js" time="22.248">
-<system-out>
-<![CDATA[Play icon count is: 27
-]]>
-</system-out>
-</testcase>
-<testcase name="Video Page › TC_04 : Validate Footer Section Is Displayed on Video Page" classname="Video.spec.js" time="22.099">
-</testcase>
-<testcase name="Video Page › TC_05 : Validate Video Detail Page Loads with Title and Video Player Visible" classname="Video.spec.js" time="52.963">
-<system-out>
-<![CDATA[Video Detail Title: The art of dynamic leadership: Rapid fire with Iman Al Qasim
+📌 Selecting Year → 2023
+✔ 2 events found for 2023
+✔ Card 1 validated for year 2023
+✔ Card 2 validated for year 2023
 ]]>
 </system-out>
 </testcase>

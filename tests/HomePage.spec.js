@@ -464,13 +464,22 @@ test.describe('Home Page', () => {
     console.log("Author Name:", await authorName.innerText());  
 
     //author image is not broken 
-   const  authorImage = page.getByRole('img', { name: 'Samriddhi Srivastava' });
+   //const  authorImage = page.getByRole('img', { name: 'Samriddhi Srivastava' });
+   const authorImageContainer = page.locator('.md\\:w-1\\/6'); 
+    // await expect(authorImage).toBeVisible();
+    // const imgSrc = await authorImage.getAttribute('src');
+    // console.log(`Author image src: ${imgSrc}`);
+    // const response = await page.request.get(imgSrc);
+    // expect(response.status()).toBe(200);
+    // console.log(`Author image is valid with status: ${response.status()}`);
+
+    const authorImage = authorImageContainer.locator('img');
     await expect(authorImage).toBeVisible();
     const imgSrc = await authorImage.getAttribute('src');
     console.log(`Author image src: ${imgSrc}`);
     const response = await page.request.get(imgSrc);
     expect(response.status()).toBe(200);
-    console.log(`Author image is valid with status: ${response.status()}`);
+    console.log(`Author image is valid with status: ${response.status()}`); 
 
   });
 
