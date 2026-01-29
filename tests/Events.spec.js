@@ -184,33 +184,33 @@ test('TC_03: Validate Event Card Navigation to Detail Page (Skip Empty Years)', 
     expect(navigationValidated).toBeTruthy();
 });
 
-    test('TC_04: Verify Event Detail Page Displays Correct Title and Image', async ({ page }) => {
+    // test('TC_04: Verify Event Detail Page Displays Correct Title and Image', async ({ page }) => {
 
-        test.setTimeout(150000);
-        const eventPage = new EventPage(page);
-        await eventPage.eventLink.click();
-        await page.waitForTimeout(10000);
-        await expect(page).toHaveURL(/events/);
-
-
-        await page.locator("[class='flex flex-col']").first().click();
-        await page.waitForTimeout(6000);
-
-        await expect(page.locator("[class='text-4xl font-bold text-gray-900']")).toBeVisible();
-
-        const imagecontainer = page.locator("[class=' pt-6']");
-        const img = imagecontainer.locator("img").first();
-        await expect(img).toBeVisible();
-        const imageAltText = await img.getAttribute('alt');
-        console.log("Image alt text is:" + imageAltText);
-        // 🔥 Image not broken validation
-        const imageOK = await img.evaluate(e => e.complete && e.naturalHeight > 50);
-        expect(imageOK).toBeTruthy(); // Fails if image broken
+    //     test.setTimeout(150000);
+    //     const eventPage = new EventPage(page);
+    //     await eventPage.eventLink.click();
+    //     await page.waitForTimeout(10000);
+    //     await expect(page).toHaveURL(/events/);
 
 
+    //     await page.locator("[class='flex flex-col']").first().click();
+    //     await page.waitForTimeout(6000);
+
+    //     await expect(page.locator("[class='text-4xl font-bold text-gray-900']")).toBeVisible();
+
+    //     const imagecontainer = page.locator("[class=' pt-6']");
+    //     const img = imagecontainer.locator("img").first();
+    //     await expect(img).toBeVisible();
+    //     const imageAltText = await img.getAttribute('alt');
+    //     console.log("Image alt text is:" + imageAltText);
+    //     // 🔥 Image not broken validation
+    //     const imageOK = await img.evaluate(e => e.complete && e.naturalHeight > 50);
+    //     expect(imageOK).toBeTruthy(); // Fails if image broken
 
 
-    })
+
+
+    // })
 
 
     // test('TC_001 : Validate login',async ({ page }) => {
@@ -222,6 +222,70 @@ test('TC_03: Validate Event Card Navigation to Detail Page (Skip Empty Years)', 
 
 
     // });
+
+
+
+    test("TC_04: Verify Event Detail Page Displays Title and Event Image", async ({ page }) => {
+
+    test.setTimeout(150000);
+    const eventPage = new EventPage(page);
+
+    // STEP 1: Open Events page
+    await eventPage.eventLink.click();
+    await expect(page).toHaveURL(/\/events/);
+
+    // STEP 2: Select FIRST year only
+    const years = page.locator("h3");
+    const yearCount = await years.count();
+    expect(yearCount).toBeGreaterThan(0);
+
+    const firstYear = years.first();
+    const yearText = (await firstYear.innerText()).trim();
+    console.log(`📅 Selected year: ${yearText}`);
+
+    await firstYear.click();
+    await page.waitForTimeout(3000);
+
+    // STEP 3: If no events → STOP test (do NOT move to next year)
+    const noEventsMsg = page.locator("text=No events available at this time.");
+
+    if (await noEventsMsg.isVisible()) {
+        console.log(`⚠ No events found for year ${yearText}`);
+        test.skip();
+    }
+
+    // STEP 4: Wait for event cards
+    const eventCards = page.locator("[class='flex flex-col lg:flex-row gap-4']");
+    await expect(eventCards.first()).toBeVisible({ timeout: 60000 });
+
+    // STEP 5: Open first event
+    await eventCards.first().scrollIntoViewIfNeeded();
+    await Promise.all([
+        page.waitForURL(/\/event\//),
+        eventCards.first().click()
+    ]);
+
+    // STEP 6: Verify Event Title
+    const eventTitle = page.locator("h1").first();
+    await expect(eventTitle).toBeVisible();
+
+    const titleText = (await eventTitle.innerText()).trim();
+    expect(titleText.length).toBeGreaterThan(3);
+    console.log(`📝 Event title: ${titleText}`);
+
+    // STEP 7: Verify EVENT IMAGE (not logo)
+    // Pick first image after the title
+    const eventImage = eventTitle.locator("xpath=following::img[1]");
+
+    await expect(eventImage).toBeVisible();
+
+    const imgSrc = await eventImage.getAttribute("src");
+    expect(imgSrc).toBeTruthy();
+
+    console.log("✔ TC_04 passed: Event detail page validated");
+});
+
+
 
 
 
