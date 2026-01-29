@@ -18,8 +18,6 @@ test.describe('Event Page', () => {
         await eventPage.eventLink.click();
         await page.waitForTimeout(10000);
         await expect(page).toHaveURL(/events/);
-
-
     });
 
 
@@ -44,7 +42,7 @@ test.describe('Event Page', () => {
         console.log(`\n📌 Selecting Year → ${yearText}`);
 
         await year.click();
-        await page.waitForTimeout(2000);
+        await page.waitForTimeout(7000);
 
         // STEP 2: Skip year if no events
         const noEventsMsg = page.locator(
