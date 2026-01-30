@@ -7,3 +7,5 @@ blob-report/*
 playwright/.cache/*
 .env
 /screenshots
+results.json
+results.xml
