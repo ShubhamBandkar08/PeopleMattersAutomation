@@ -73,7 +73,7 @@ async open(url) {
 
 
   async clickOnSkip() {
-    const skip = this.page.getByRole('button', { name: 'Skip' });
+    const skip = this.page.getByText('Skip');
     // const skip = this.page.locator("[class*='text-sm text-white flex items-center gap-1 absolute top-4 right-4']");
     if (await skip.isVisible()) 
       await skip.click();

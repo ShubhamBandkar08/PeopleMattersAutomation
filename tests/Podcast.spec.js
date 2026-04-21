@@ -216,9 +216,9 @@ test.describe('Podcast Page', {}, () => {
     // 4️⃣ Validate Podcast Detail Page Title
     const detailPageTitle = page.locator("h1.text-4xl.md\\:text-5xl.font-medium.text-gray-900.mb-6");
     await expect(detailPageTitle).toBeVisible();
-    await expect(page.getByRole('button', { name: 'Share on Facebook' })).toBeVisible();
-    await expect(page.getByRole('button', { name: 'Share on LinkedIn' })).toBeVisible();
-    await expect(page.getByRole('button', { name: 'Share on Twitter' })).toBeVisible();
+    await expect(page.getByTitle('Share on Facebook')).toBeVisible();
+    await expect(page.getByTitle('Share on Twitter')).toBeVisible();
+    await expect(page.getByTitle('Share on LinkedIn')).toBeVisible();
   });
 
 });

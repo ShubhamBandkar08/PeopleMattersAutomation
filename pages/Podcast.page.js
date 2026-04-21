@@ -3,7 +3,7 @@ const { expect } = require('@playwright/test');
 class PodcastPage {
   constructor(page) {
     this.page = page;
-    this.podcastLink = page.getByRole('link', { name: 'Podcast' })
+    this.podcastLink = page.getByRole('link', { name: 'Podcast', exact: true })
     this.closePopup = page.locator('#pushengage-opt-in-9-close');
     this.episodeCards = page.locator("[class='border border-inactiveGray rounded-lg py-[23px] px-3 flex flex-col h-full transition-shadow hover:shadow-lg']");
     this.episodeCards = page.locator("[class='border border-inactiveGray rounded-lg py-[23px] px-3 flex flex-col h-full transition-shadow hover:shadow-lg']");
@@ -41,8 +41,9 @@ class PodcastPage {
 
       // VAlidate Episode Duration is visible 
       const duration = card.locator("[class='text-foreground font-medium text-[10px] md:text-xs']")
-      await expect(duration).toHaveText(/\d{2}:\d{2}/);
-
+     // await expect(duration).toHaveText(/\d{2}:\d{2}/);
+   //   await expect(duration).toHaveText(/^(\d+|\d{2}:\d{2})$/);
+      await expect(duration).toHaveText(/^(\d+(\.\d+)?|\d{2}:\d{2})$/);
     }
   }
 

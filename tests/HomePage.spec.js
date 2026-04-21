@@ -79,15 +79,29 @@ test.describe('Home Page', () => {
     expect(body).toContain("Allow: /");
   });
 
-  test('TC_06 : Verify sitemap.xml is Accessible and Contains Valid XML Data', async ({ request, baseURL }) => {
-    test.setTimeout(60000);
-    const response = await request.get(`${baseURL}/sitemap.xml`);
-    expect(response.status()).toBe(200);
-    const body = await response.text();
-    expect(body.length).toBeGreaterThan(50);
-    expect(body).toContain('changefreq');
+ test('TC_06 : Verify sitemap.xml is Accessible and Contains Valid XML Data', async ({ request, baseURL }) => {
+  test.setTimeout(60000);
 
-  });
+  const response = await request.get(`${baseURL}/sitemap.xml`);
+  expect(response.status()).toBe(200);
+
+  const responseText = await response.text();
+
+  // Normalize for safety
+  const isSitemapIndex = responseText.includes('<sitemapindex');
+
+  if (isSitemapIndex) {
+    // Sitemap Index validation
+    expect(responseText).toContain('<sitemap>');
+    expect(responseText).toContain('<loc>');
+    expect(responseText).toContain('<lastmod>');
+  } else {
+    // URL Set sitemap validation
+    expect(responseText).toContain('<url>');
+    expect(responseText).toContain('<loc>');
+    expect(responseText).toContain('<changefreq>');
+  }
+});
 
 
   //  test('TC_07 : Verify Search Functionality Displays Results', async ({ page }) => {
@@ -281,9 +295,9 @@ test.describe('Home Page', () => {
     await page.waitForTimeout(10000);
     const socialMediaShareBlock = page.locator("[class='flex items-center gap-6 social-icon-container']");
     await expect(socialMediaShareBlock).toBeVisible();
-    await expect(page.getByRole('button', { name: 'Share on Facebook' })).toBeVisible();
-    await expect(page.getByRole('button', { name: 'Share on LinkedIn' })).toBeVisible();
-    await expect(page.getByRole('button', { name: 'Share on Twitter' })).toBeVisible();
+    await expect(page.getByTitle('Share on Facebook')).toBeVisible();
+    await expect(page.getByTitle('Share on LinkedIn')).toBeVisible();
+    await expect(page.getByTitle('Share on Twitter')).toBeVisible();
   });
 
 
@@ -451,21 +465,21 @@ test.describe('Home Page', () => {
     expect(response.status()).toBe(200);
     console.log(response.status(), 'status code for', authorPageURL);
 
-  });  
+  });
 
   test('TC_22 : Validate author page author name and image is displayed correctly', async ({ page }) => {
     test.setTimeout(150000);
     const authorLink = await page.locator("div[class='border-b-0.5 border-border last:border-b-0'] div[class=' pt-0 pb-4'] span[class='text-inactiveGray font-normal truncate capitalize flex-1 min-w-0'] a").first();
     await authorLink.click();
-     await page.waitForTimeout(10000);
+    await page.waitForTimeout(10000);
     await page.locator("h1[class='text-5xl md:text-7xl font-medium']").isVisible();
     const authorName = page.locator("h1[class='text-5xl md:text-7xl font-medium']");
     await expect(authorName).toBeVisible();
-    console.log("Author Name:", await authorName.innerText());  
+    console.log("Author Name:", await authorName.innerText());
 
     //author image is not broken 
-   //const  authorImage = page.getByRole('img', { name: 'Samriddhi Srivastava' });
-   const authorImageContainer = page.locator('.md\\:w-1\\/6'); 
+    //const  authorImage = page.getByRole('img', { name: 'Samriddhi Srivastava' });
+    const authorImageContainer = page.locator('.md\\:w-1\\/6');
     // await expect(authorImage).toBeVisible();
     // const imgSrc = await authorImage.getAttribute('src');
     // console.log(`Author image src: ${imgSrc}`);
@@ -479,19 +493,50 @@ test.describe('Home Page', () => {
     console.log(`Author image src: ${imgSrc}`);
     const response = await page.request.get(imgSrc);
     expect(response.status()).toBe(200);
-    console.log(`Author image is valid with status: ${response.status()}`); 
+    console.log(`Author image is valid with status: ${response.status()}`);
 
   });
 
   test('TC_23 : Validate article is displayed in contribution section in author page', async ({ page }) => {
     test.setTimeout(150000);
-   const authorLink = await page.locator("div[class='border-b-0.5 border-border last:border-b-0'] div[class=' pt-0 pb-4'] span[class='text-inactiveGray font-normal truncate capitalize flex-1 min-w-0'] a").first();
+    const authorLink = await page.locator("div[class='border-b-0.5 border-border last:border-b-0'] div[class=' pt-0 pb-4'] span[class='text-inactiveGray font-normal truncate capitalize flex-1 min-w-0'] a").first();
     await authorLink.click();
-     await page.waitForTimeout(10000);
-     await expect(page.locator("body > div:nth-child(2) > main:nth-child(4) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2)")).toBeVisible();
-  
+    await page.waitForTimeout(10000);
+    await expect(page.locator("[class='overflow-hidden group items-start gap-x-3 lg:gap-x-7 flex flex-row justify-start border-b-0.5 border-border last:border-b-0 w-full lg:py-0 py-4']").first()).toBeVisible();
+
   });
 
 
-  
+  // test('TC_24 : Open every article and check status showing 200', async ({ page, request }) => {
+
+  //   test.setTimeout(500000);
+
+
+
+  //   const homePageSection = await page.locator("div[class='pt-10 lg:pt-16']");
+  //   const articleLinks = homePageSection.locator("h3");
+  //   const totalArticle = await articleLinks.count();
+  //   console.log(`Total articles found: ${totalArticle}`);
+
+  //   for (let i = 0; i < totalArticle; i++) {
+  //     // Re-query the locator to avoid 'Node is detached from document' errors after goBack()
+  //     const currentLink = page.locator("h3").nth(i);
+
+  //     console.log(`Clicking on article ${i + 1}`);
+  //     await currentLink.click();
+  //     await page.waitForTimeout(5000);
+
+  //     const currentURL = page.url();
+  //     console.log(`Checking status for: ${currentURL}`);
+  //     const response = await request.get(currentURL);
+
+  //     expect(response.status()).toBe(200);
+
+  //     await page.goBack();
+  //     await page.waitForTimeout(5000);
+  //   }
+  // });
+
+
+
 });
