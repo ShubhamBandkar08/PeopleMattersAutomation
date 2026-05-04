@@ -118,7 +118,7 @@ test.describe('Research Page', () => {
         await page.waitForTimeout(10000);
         page.locator("[class='relative w-full mb-4 overflow-hidden rounded aspect-video']").first().click();
         await page.waitForTimeout(10000);
-        const whatsappBtn = page.getByRole('link', { name: 'Join Us' })
+        const whatsappBtn = page.getByRole('link', { name: 'Join Us', exact: true });
         await expect(whatsappBtn).toBeVisible();
         const [newPage] = await Promise.all([
             page.waitForEvent('popup'),

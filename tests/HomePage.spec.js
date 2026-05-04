@@ -60,6 +60,7 @@ test.describe('Home Page', () => {
     const u = new URL(currentURL);
     const ampURL = `${u.origin}/amp${u.pathname}${u.search}${u.hash}`;
     const res = await page.request.get(ampURL);
+     await page.waitForTimeout(5000);
     expect(res.status()).toBe(200);
 
   });
@@ -225,7 +226,7 @@ test.describe('Home Page', () => {
 
     const firstArticle = page.locator(".text-inkBlack.my-0.-tracking-\\[1\\%\\].md\\:text-4xl.text-2xl.font-medium.mb-5").first();
 
-    await firstArticle.waitFor({ state: 'visible' });
+    await page.waitForTimeout(4000);
     const articleTitle = await firstArticle.innerText();
     console.log("Opening article:", articleTitle);
 
