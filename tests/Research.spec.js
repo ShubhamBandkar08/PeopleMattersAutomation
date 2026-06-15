@@ -108,7 +108,7 @@ test.describe('Research Page', () => {
         page.locator("[class='relative w-full mb-4 overflow-hidden rounded aspect-video']").first().click();
         await page.waitForTimeout(10000);
         // Publish date
-        await expect(page.locator('time').first()).toBeVisible();
+        await expect(page.locator('time').first(    )).toBeVisible();
     })
 
     test('TC_08: Verify WhatsApp “Join Us” Button Opens WhatsApp Page', async ({ page }) => {
